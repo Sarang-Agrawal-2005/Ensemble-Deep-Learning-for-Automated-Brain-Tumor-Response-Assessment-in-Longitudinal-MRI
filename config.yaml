@@ -1,0 +1,50 @@
+# ------------------------------------------------------------------
+# dataset paths
+base_path: "/home/ws5/Desktop/BRATS (WORK)/BraTS_Challenge_2025/data"
+patients_json: "patients.json"
+
+# pre-trained weights
+pretrained_paths:
+  resnet34: "/home/ws5/Desktop/3D CNN/dummy_path/models--TencentMedicalNet--MedicalNet-Resnet34/snapshots/88ab6700282025f59006c121d60a365c9ae6ba84/resnet_34_23dataset.pth"
+  densenet121: "/home/ws5/Desktop/3D CNN/dummy_path/densenet121_imagenet_alternative.pth"
+  efficientnet_b3: "/home/ws5/Desktop/3D CNN/dummy_path/efficientnet_b3_imagenet.pth"
+
+# hardware
+hardware:
+  device: "cuda:0"
+  batch_size: 4
+  num_workers: 20
+  mixed_precision: true
+  pin_memory: true
+  cache_dataset: true
+  prefetch_factor: 4
+  persistent_workers: true
+
+# models
+models:
+  enabled: ["resnet34", "densenet121", "efficientnet3d"]
+  input_channels: 8       # 4 baseline + 4 follow-up
+  num_classes: 4
+  image_size: [128, 128, 128]
+
+# training
+training:
+  epochs: 200
+  learning_rate: 2.0e-4
+  weight_decay: 5.0e-5
+  early_stopping_patience: 40
+  gradient_clip_norm: 1.0
+  save_frequency: 20
+
+# imbalance handling
+class_handling:
+  weights: [40.0, 40.0, 4.0, 1.0]
+  focal_alpha: 0.8
+  focal_gamma: 2.5
+  label_smoothing: 0.1
+
+# output
+output:
+  checkpoint_dir: "outputs/checkpoints"
+  log_dir: "outputs/logs"
+  prediction_file: "outputs/predictions/class_probabilities.json"

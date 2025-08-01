@@ -1,0 +1,1035 @@
+2025-07-03 22:56:50,373 - INFO - Using device: cuda:0
+2025-07-03 22:56:50,373 - INFO - Loading patients.json...
+2025-07-03 22:56:50,375 - INFO - Extracting cases from patient data...
+2025-07-03 22:56:50,377 - INFO - train dataset: 288 cases
+2025-07-03 22:56:50,377 - INFO - Class distribution: {3: 188, 2: 65, 0: 19, 1: 16}
+2025-07-03 22:56:50,377 - INFO - Loading cached data from cache/cached_volumes_train.pkl
+2025-07-03 22:57:01,419 - INFO - Loaded 288 cached volumes
+2025-07-03 22:57:01,419 - INFO - Loading patients.json...
+2025-07-03 22:57:01,421 - INFO - Extracting cases from patient data...
+2025-07-03 22:57:01,422 - INFO - val dataset: 73 cases
+2025-07-03 22:57:01,422 - INFO - Class distribution: {3: 42, 2: 20, 0: 7, 1: 4}
+2025-07-03 22:57:01,422 - INFO - Loading cached data from cache/cached_volumes_val.pkl
+2025-07-03 22:57:04,201 - INFO - Loaded 73 cached volumes
+2025-07-03 22:57:05,314 - INFO - ResNet34_3D loaded 197 layers from '/home/ws5/Desktop/3D CNN/dummy_path/models--TencentMedicalNet--MedicalNet-Resnet34/snapshots/88ab6700282025f59006c121d60a365c9ae6ba84/resnet_34_23dataset.pth'
+2025-07-03 22:57:05,711 - INFO - DenseNet121_3D loaded 25 layers from '/home/ws5/Desktop/3D CNN/dummy_path/densenet121_imagenet_alternative.pth'
+2025-07-03 22:57:06,027 - INFO - EfficientNet3D loaded 10 layers from '/home/ws5/Desktop/3D CNN/dummy_path/efficientnet_b3_imagenet.pth'
+2025-07-03 22:59:05,763 - INFO - Using device: cuda:0
+2025-07-03 22:59:05,763 - INFO - Loading patients.json...
+2025-07-03 22:59:05,766 - INFO - Extracting cases from patient data...
+2025-07-03 22:59:05,768 - INFO - train dataset: 288 cases
+2025-07-03 22:59:05,769 - INFO - Class distribution: {3: 188, 2: 65, 0: 19, 1: 16}
+2025-07-03 22:59:05,769 - INFO - Loading cached data from cache/cached_volumes_train.pkl
+2025-07-03 22:59:17,077 - INFO - Loaded 288 cached volumes
+2025-07-03 22:59:17,077 - INFO - Loading patients.json...
+2025-07-03 22:59:17,079 - INFO - Extracting cases from patient data...
+2025-07-03 22:59:17,080 - INFO - val dataset: 73 cases
+2025-07-03 22:59:17,080 - INFO - Class distribution: {3: 42, 2: 20, 0: 7, 1: 4}
+2025-07-03 22:59:17,080 - INFO - Loading cached data from cache/cached_volumes_val.pkl
+2025-07-03 22:59:19,878 - INFO - Loaded 73 cached volumes
+2025-07-03 22:59:20,998 - INFO - ResNet34_3D loaded 197 layers from '/home/ws5/Desktop/3D CNN/dummy_path/models--TencentMedicalNet--MedicalNet-Resnet34/snapshots/88ab6700282025f59006c121d60a365c9ae6ba84/resnet_34_23dataset.pth'
+2025-07-03 22:59:21,388 - INFO - DenseNet121_3D loaded 25 layers from '/home/ws5/Desktop/3D CNN/dummy_path/densenet121_imagenet_alternative.pth'
+2025-07-03 22:59:21,711 - INFO - EfficientNet3D loaded 10 layers from '/home/ws5/Desktop/3D CNN/dummy_path/efficientnet_b3_imagenet.pth'
+2025-07-03 23:05:32,666 - INFO - Using device: cuda:0
+2025-07-03 23:05:32,666 - INFO - Loading patients.json...
+2025-07-03 23:05:32,668 - INFO - Extracting cases from patient data...
+2025-07-03 23:05:32,670 - INFO - train dataset: 288 cases
+2025-07-03 23:05:32,670 - INFO - Class distribution: {3: 188, 2: 65, 0: 19, 1: 16}
+2025-07-03 23:05:32,670 - INFO - Loading cached data from cache/cached_volumes_train.pkl
+2025-07-03 23:05:45,272 - INFO - Loaded 288 cached volumes
+2025-07-03 23:05:45,273 - INFO - Loading patients.json...
+2025-07-03 23:05:45,274 - INFO - Extracting cases from patient data...
+2025-07-03 23:05:45,276 - INFO - val dataset: 73 cases
+2025-07-03 23:05:45,276 - INFO - Class distribution: {3: 42, 2: 20, 0: 7, 1: 4}
+2025-07-03 23:05:45,276 - INFO - Loading cached data from cache/cached_volumes_val.pkl
+2025-07-03 23:05:48,454 - INFO - Loaded 73 cached volumes
+2025-07-03 23:05:49,587 - INFO - ResNet34_3D loaded 197 layers from '/home/ws5/Desktop/3D CNN/dummy_path/models--TencentMedicalNet--MedicalNet-Resnet34/snapshots/88ab6700282025f59006c121d60a365c9ae6ba84/resnet_34_23dataset.pth'
+2025-07-03 23:05:50,006 - INFO - DenseNet121_3D loaded 25 layers from '/home/ws5/Desktop/3D CNN/dummy_path/densenet121_imagenet_alternative.pth'
+2025-07-03 23:05:50,319 - INFO - EfficientNet3D loaded 10 layers from '/home/ws5/Desktop/3D CNN/dummy_path/efficientnet_b3_imagenet.pth'
+2025-07-03 23:07:40,887 - INFO - Using device: cuda:0
+2025-07-03 23:07:40,887 - INFO - Loading patients.json...
+2025-07-03 23:07:40,889 - INFO - Extracting cases from patient data...
+2025-07-03 23:07:40,890 - INFO - train dataset: 288 cases
+2025-07-03 23:07:40,891 - INFO - Class distribution: {3: 188, 2: 65, 0: 19, 1: 16}
+2025-07-03 23:07:40,891 - INFO - Loading cached data from cache/cached_volumes_train.pkl
+2025-07-03 23:07:53,764 - INFO - Loaded 288 cached volumes
+2025-07-03 23:07:53,764 - INFO - Loading patients.json...
+2025-07-03 23:07:53,766 - INFO - Extracting cases from patient data...
+2025-07-03 23:07:53,767 - INFO - val dataset: 73 cases
+2025-07-03 23:07:53,767 - INFO - Class distribution: {3: 42, 2: 20, 0: 7, 1: 4}
+2025-07-03 23:07:53,767 - INFO - Loading cached data from cache/cached_volumes_val.pkl
+2025-07-03 23:07:57,006 - INFO - Loaded 73 cached volumes
+2025-07-03 23:07:58,131 - INFO - ResNet34_3D loaded 197 layers from '/home/ws5/Desktop/3D CNN/dummy_path/models--TencentMedicalNet--MedicalNet-Resnet34/snapshots/88ab6700282025f59006c121d60a365c9ae6ba84/resnet_34_23dataset.pth'
+2025-07-03 23:07:58,675 - INFO - DenseNet121_3D loaded 25 layers from '/home/ws5/Desktop/3D CNN/dummy_path/densenet121_imagenet_alternative.pth'
+2025-07-03 23:07:58,987 - INFO - EfficientNet3D loaded 10 layers from '/home/ws5/Desktop/3D CNN/dummy_path/efficientnet_b3_imagenet.pth'
+2025-07-03 23:11:27,248 - INFO - Using device: cuda:0
+2025-07-03 23:11:27,248 - INFO - Loading patients.json...
+2025-07-03 23:11:27,250 - INFO - Extracting cases from patient data...
+2025-07-03 23:11:27,252 - INFO - train dataset: 288 cases
+2025-07-03 23:11:27,252 - INFO - Class distribution: {3: 188, 2: 65, 0: 19, 1: 16}
+2025-07-03 23:11:27,252 - INFO - Loading cached data from cache/cached_volumes_train.pkl
+2025-07-03 23:11:38,444 - INFO - Loaded 288 cached volumes
+2025-07-03 23:11:38,445 - INFO - Loading patients.json...
+2025-07-03 23:11:38,447 - INFO - Extracting cases from patient data...
+2025-07-03 23:11:38,448 - INFO - val dataset: 73 cases
+2025-07-03 23:11:38,448 - INFO - Class distribution: {3: 42, 2: 20, 0: 7, 1: 4}
+2025-07-03 23:11:38,448 - INFO - Loading cached data from cache/cached_volumes_val.pkl
+2025-07-03 23:11:41,200 - INFO - Loaded 73 cached volumes
+2025-07-03 23:11:42,277 - INFO - ResNet34_3D loaded 197 layers from '/home/ws5/Desktop/3D CNN/dummy_path/models--TencentMedicalNet--MedicalNet-Resnet34/snapshots/88ab6700282025f59006c121d60a365c9ae6ba84/resnet_34_23dataset.pth'
+2025-07-03 23:11:42,668 - INFO - DenseNet121_3D loaded 25 layers from '/home/ws5/Desktop/3D CNN/dummy_path/densenet121_imagenet_alternative.pth'
+2025-07-03 23:11:42,965 - INFO - EfficientNet3D loaded 10 layers from '/home/ws5/Desktop/3D CNN/dummy_path/efficientnet_b3_imagenet.pth'
+2025-07-03 23:12:58,752 - INFO - 🏆 New best resnet34: F1 = 0.0168
+2025-07-03 23:12:58,753 - INFO - resnet34 Epoch 1: Train F1=0.347, Val F1=0.017
+2025-07-03 23:13:24,798 - INFO - 🏆 New best densenet121: F1 = 0.0057
+2025-07-03 23:13:24,799 - INFO - densenet121 Epoch 1: Train F1=0.427, Val F1=0.006
+2025-07-03 23:13:59,625 - INFO - 🏆 New best efficientnet3d: F1 = 0.0057
+2025-07-03 23:13:59,626 - INFO - efficientnet3d Epoch 1: Train F1=0.367, Val F1=0.006
+2025-07-03 23:14:40,470 - INFO - 🏆 New best resnet34: F1 = 0.0444
+2025-07-03 23:14:40,471 - INFO - resnet34 Epoch 2: Train F1=0.424, Val F1=0.044
+2025-07-03 23:15:03,130 - INFO - 🏆 New best densenet121: F1 = 0.0593
+2025-07-03 23:15:03,132 - INFO - densenet121 Epoch 2: Train F1=0.459, Val F1=0.059
+2025-07-03 23:15:31,208 - INFO - efficientnet3d Epoch 2: Train F1=0.335, Val F1=0.006
+2025-07-03 23:16:13,980 - INFO - 🏆 New best resnet34: F1 = 0.0483
+2025-07-03 23:16:13,981 - INFO - resnet34 Epoch 3: Train F1=0.466, Val F1=0.048
+2025-07-03 23:16:35,891 - INFO - 🏆 New best densenet121: F1 = 0.0958
+2025-07-03 23:16:35,893 - INFO - densenet121 Epoch 3: Train F1=0.487, Val F1=0.096
+2025-07-03 23:17:05,602 - INFO - efficientnet3d Epoch 3: Train F1=0.333, Val F1=0.006
+2025-07-03 23:17:46,371 - INFO - resnet34 Epoch 4: Train F1=0.477, Val F1=0.041
+2025-07-03 23:18:07,770 - INFO - densenet121 Epoch 4: Train F1=0.488, Val F1=0.030
+2025-07-03 23:18:37,372 - INFO - efficientnet3d Epoch 4: Train F1=0.355, Val F1=0.006
+2025-07-03 23:19:20,313 - INFO - 🏆 New best resnet34: F1 = 0.0823
+2025-07-03 23:19:20,313 - INFO - resnet34 Epoch 5: Train F1=0.480, Val F1=0.082
+2025-07-03 23:19:42,261 - INFO - densenet121 Epoch 5: Train F1=0.550, Val F1=0.018
+2025-07-03 23:20:10,607 - INFO - 🏆 New best efficientnet3d: F1 = 0.0168
+2025-07-03 23:20:10,609 - INFO - efficientnet3d Epoch 5: Train F1=0.311, Val F1=0.017
+2025-07-03 23:20:53,279 - INFO - 🏆 New best resnet34: F1 = 0.0906
+2025-07-03 23:20:53,279 - INFO - resnet34 Epoch 6: Train F1=0.550, Val F1=0.091
+2025-07-03 23:21:15,033 - INFO - 🏆 New best densenet121: F1 = 0.2021
+2025-07-03 23:21:15,035 - INFO - densenet121 Epoch 6: Train F1=0.556, Val F1=0.202
+2025-07-03 23:21:46,261 - INFO - efficientnet3d Epoch 6: Train F1=0.335, Val F1=0.017
+2025-07-03 23:22:29,563 - INFO - resnet34 Epoch 7: Train F1=0.525, Val F1=0.027
+2025-07-03 23:22:51,986 - INFO - densenet121 Epoch 7: Train F1=0.585, Val F1=0.158
+2025-07-03 23:23:21,359 - INFO - efficientnet3d Epoch 7: Train F1=0.366, Val F1=0.006
+2025-07-03 23:24:03,012 - INFO - 🏆 New best resnet34: F1 = 0.1781
+2025-07-03 23:24:03,012 - INFO - resnet34 Epoch 8: Train F1=0.547, Val F1=0.178
+2025-07-03 23:24:24,682 - INFO - densenet121 Epoch 8: Train F1=0.601, Val F1=0.177
+2025-07-03 23:24:55,358 - INFO - efficientnet3d Epoch 8: Train F1=0.335, Val F1=0.017
+2025-07-03 23:25:36,775 - INFO - resnet34 Epoch 9: Train F1=0.573, Val F1=0.063
+2025-07-03 23:25:56,978 - INFO - densenet121 Epoch 9: Train F1=0.610, Val F1=0.124
+2025-07-03 23:26:27,751 - INFO - efficientnet3d Epoch 9: Train F1=0.278, Val F1=0.017
+2025-07-03 23:27:08,823 - INFO - resnet34 Epoch 10: Train F1=0.615, Val F1=0.097
+2025-07-03 23:27:30,926 - INFO - densenet121 Epoch 10: Train F1=0.654, Val F1=0.187
+2025-07-03 23:28:00,032 - INFO - 🏆 New best efficientnet3d: F1 = 0.0217
+2025-07-03 23:28:00,034 - INFO - efficientnet3d Epoch 10: Train F1=0.335, Val F1=0.022
+2025-07-03 23:28:40,751 - INFO - resnet34 Epoch 11: Train F1=0.587, Val F1=0.160
+2025-07-03 23:29:01,311 - INFO - densenet121 Epoch 11: Train F1=0.654, Val F1=0.160
+2025-07-03 23:29:31,291 - INFO - efficientnet3d Epoch 11: Train F1=0.327, Val F1=0.017
+2025-07-03 23:30:14,855 - INFO - resnet34 Epoch 12: Train F1=0.633, Val F1=0.166
+2025-07-03 23:30:38,137 - INFO - 🏆 New best densenet121: F1 = 0.2130
+2025-07-03 23:30:38,139 - INFO - densenet121 Epoch 12: Train F1=0.643, Val F1=0.213
+2025-07-03 23:31:06,643 - INFO - efficientnet3d Epoch 12: Train F1=0.350, Val F1=0.017
+2025-07-03 23:31:46,156 - INFO - resnet34 Epoch 13: Train F1=0.595, Val F1=0.169
+2025-07-03 23:32:09,174 - INFO - densenet121 Epoch 13: Train F1=0.658, Val F1=0.207
+2025-07-03 23:32:37,397 - INFO - 🏆 New best efficientnet3d: F1 = 0.0272
+2025-07-03 23:32:37,399 - INFO - efficientnet3d Epoch 13: Train F1=0.312, Val F1=0.027
+2025-07-03 23:33:19,709 - INFO - 🏆 New best resnet34: F1 = 0.1821
+2025-07-03 23:33:19,711 - INFO - resnet34 Epoch 14: Train F1=0.642, Val F1=0.182
+2025-07-03 23:33:42,521 - INFO - 🏆 New best densenet121: F1 = 0.2942
+2025-07-03 23:33:42,522 - INFO - densenet121 Epoch 14: Train F1=0.620, Val F1=0.294
+2025-07-03 23:34:14,931 - INFO - efficientnet3d Epoch 14: Train F1=0.392, Val F1=0.025
+2025-07-03 23:34:54,203 - INFO - resnet34 Epoch 15: Train F1=0.641, Val F1=0.152
+2025-07-03 23:35:18,118 - INFO - densenet121 Epoch 15: Train F1=0.742, Val F1=0.181
+2025-07-03 23:35:49,256 - INFO - 🏆 New best efficientnet3d: F1 = 0.0355
+2025-07-03 23:35:49,258 - INFO - efficientnet3d Epoch 15: Train F1=0.337, Val F1=0.035
+2025-07-03 23:36:28,686 - INFO - resnet34 Epoch 16: Train F1=0.696, Val F1=0.172
+2025-07-03 23:36:53,890 - INFO - densenet121 Epoch 16: Train F1=0.715, Val F1=0.230
+2025-07-03 23:37:22,625 - INFO - 🏆 New best efficientnet3d: F1 = 0.0401
+2025-07-03 23:37:22,628 - INFO - efficientnet3d Epoch 16: Train F1=0.454, Val F1=0.040
+2025-07-03 23:38:01,873 - INFO - resnet34 Epoch 17: Train F1=0.687, Val F1=0.169
+2025-07-03 23:38:26,425 - INFO - 🏆 New best densenet121: F1 = 0.3690
+2025-07-03 23:38:26,426 - INFO - densenet121 Epoch 17: Train F1=0.694, Val F1=0.369
+2025-07-03 23:38:59,409 - INFO - 🏆 New best efficientnet3d: F1 = 0.2075
+2025-07-03 23:38:59,410 - INFO - efficientnet3d Epoch 17: Train F1=0.526, Val F1=0.207
+2025-07-03 23:39:41,641 - INFO - 🏆 New best resnet34: F1 = 0.2030
+2025-07-03 23:39:41,642 - INFO - resnet34 Epoch 18: Train F1=0.717, Val F1=0.203
+2025-07-03 23:40:05,346 - INFO - densenet121 Epoch 18: Train F1=0.786, Val F1=0.221
+2025-07-03 23:40:34,837 - INFO - 🏆 New best efficientnet3d: F1 = 0.3631
+2025-07-03 23:40:34,838 - INFO - efficientnet3d Epoch 18: Train F1=0.503, Val F1=0.363
+2025-07-03 23:41:16,948 - INFO - resnet34 Epoch 19: Train F1=0.682, Val F1=0.161
+2025-07-03 23:41:39,653 - INFO - densenet121 Epoch 19: Train F1=0.732, Val F1=0.219
+2025-07-03 23:42:09,610 - INFO - efficientnet3d Epoch 19: Train F1=0.562, Val F1=0.107
+2025-07-03 23:42:50,424 - INFO - resnet34 Epoch 20: Train F1=0.679, Val F1=0.185
+2025-07-03 23:43:12,677 - INFO - densenet121 Epoch 20: Train F1=0.761, Val F1=0.296
+2025-07-03 23:43:43,478 - INFO - efficientnet3d Epoch 20: Train F1=0.586, Val F1=0.189
+2025-07-03 23:44:27,921 - INFO - 🏆 New best resnet34: F1 = 0.2701
+2025-07-03 23:44:27,922 - INFO - resnet34 Epoch 21: Train F1=0.678, Val F1=0.270
+2025-07-03 23:44:52,039 - INFO - densenet121 Epoch 21: Train F1=0.774, Val F1=0.336
+2025-07-03 23:45:23,485 - INFO - efficientnet3d Epoch 21: Train F1=0.616, Val F1=0.180
+2025-07-03 23:46:05,861 - INFO - resnet34 Epoch 22: Train F1=0.681, Val F1=0.161
+2025-07-03 23:46:30,131 - INFO - densenet121 Epoch 22: Train F1=0.760, Val F1=0.205
+2025-07-03 23:47:01,694 - INFO - efficientnet3d Epoch 22: Train F1=0.635, Val F1=0.172
+2025-07-03 23:47:43,251 - INFO - resnet34 Epoch 23: Train F1=0.730, Val F1=0.173
+2025-07-03 23:48:15,424 - INFO - Using device: cuda:0
+2025-07-03 23:48:15,424 - INFO - Loading patients.json...
+2025-07-03 23:48:15,426 - INFO - Extracting cases from patient data...
+2025-07-03 23:48:15,428 - INFO - train dataset: 288 cases
+2025-07-03 23:48:15,428 - INFO - Class distribution: {3: 188, 2: 65, 0: 19, 1: 16}
+2025-07-03 23:48:15,428 - INFO - Loading cached data from cache/cached_volumes_train.pkl
+2025-07-03 23:48:26,668 - INFO - Loaded 288 cached volumes
+2025-07-03 23:48:26,669 - INFO - Loading patients.json...
+2025-07-03 23:48:26,670 - INFO - Extracting cases from patient data...
+2025-07-03 23:48:26,672 - INFO - val dataset: 73 cases
+2025-07-03 23:48:26,672 - INFO - Class distribution: {3: 42, 2: 20, 0: 7, 1: 4}
+2025-07-03 23:48:26,672 - INFO - Loading cached data from cache/cached_volumes_val.pkl
+2025-07-03 23:48:29,491 - INFO - Loaded 73 cached volumes
+2025-07-03 23:48:30,579 - INFO - ResNet34_3D loaded 197 layers from '/home/ws5/Desktop/3D CNN/dummy_path/models--TencentMedicalNet--MedicalNet-Resnet34/snapshots/88ab6700282025f59006c121d60a365c9ae6ba84/resnet_34_23dataset.pth'
+2025-07-03 23:48:30,987 - INFO - DenseNet121_3D loaded 25 layers from '/home/ws5/Desktop/3D CNN/dummy_path/densenet121_imagenet_alternative.pth'
+2025-07-03 23:48:31,310 - INFO - EfficientNet3D loaded 10 layers from '/home/ws5/Desktop/3D CNN/dummy_path/efficientnet_b3_imagenet.pth'
+2025-07-03 23:48:31,349 - INFO - ===== Epoch 1/200 =====
+2025-07-03 23:50:57,531 - INFO - Using device: cuda:0
+2025-07-03 23:50:57,531 - INFO - Loading patients.json...
+2025-07-03 23:50:57,533 - INFO - Extracting cases from patient data...
+2025-07-03 23:50:57,535 - INFO - train dataset: 288 cases
+2025-07-03 23:50:57,535 - INFO - Class distribution: {3: 188, 2: 65, 0: 19, 1: 16}
+2025-07-03 23:50:57,535 - INFO - Loading cached data from cache/cached_volumes_train.pkl
+2025-07-03 23:51:08,563 - INFO - Loaded 288 cached volumes
+2025-07-03 23:51:08,564 - INFO - Loading patients.json...
+2025-07-03 23:51:08,565 - INFO - Extracting cases from patient data...
+2025-07-03 23:51:08,566 - INFO - val dataset: 73 cases
+2025-07-03 23:51:08,567 - INFO - Class distribution: {3: 42, 2: 20, 0: 7, 1: 4}
+2025-07-03 23:51:08,567 - INFO - Loading cached data from cache/cached_volumes_val.pkl
+2025-07-03 23:51:11,310 - INFO - Loaded 73 cached volumes
+2025-07-03 23:51:12,393 - INFO - ResNet34_3D loaded 197 layers from '/home/ws5/Desktop/3D CNN/dummy_path/models--TencentMedicalNet--MedicalNet-Resnet34/snapshots/88ab6700282025f59006c121d60a365c9ae6ba84/resnet_34_23dataset.pth'
+2025-07-03 23:51:12,806 - INFO - DenseNet121_3D loaded 25 layers from '/home/ws5/Desktop/3D CNN/dummy_path/densenet121_imagenet_alternative.pth'
+2025-07-03 23:51:13,121 - INFO - EfficientNet3D loaded 10 layers from '/home/ws5/Desktop/3D CNN/dummy_path/efficientnet_b3_imagenet.pth'
+2025-07-03 23:51:13,160 - INFO - ===== Epoch 1/200 =====
+2025-07-03 23:52:23,241 - INFO - resnet34 Train loss=0.822, acc=0.465 | Val loss=4.204, acc=0.096, rank=1.00
+2025-07-03 23:52:49,674 - INFO - densenet121 Train loss=0.778, acc=0.451 | Val loss=1.894, acc=0.151, rank=1.00
+2025-07-03 23:53:22,374 - INFO - efficientnet3d Train loss=4.031, acc=0.309 | Val loss=2.818, acc=0.096, rank=1.00
+2025-07-03 23:53:22,383 - INFO - ===== Epoch 2/200 =====
+2025-07-03 23:54:01,634 - INFO - resnet34 Train loss=0.653, acc=0.566 | Val loss=2.223, acc=0.123, rank=1.00
+2025-07-03 23:54:25,558 - INFO - densenet121 Train loss=0.702, acc=0.538 | Val loss=2.373, acc=0.205, rank=1.00
+2025-07-03 23:54:54,313 - INFO - efficientnet3d Train loss=3.446, acc=0.358 | Val loss=2.802, acc=0.096, rank=1.00
+2025-07-03 23:54:54,319 - INFO - ===== Epoch 3/200 =====
+2025-07-03 23:55:35,965 - INFO - resnet34 Train loss=0.705, acc=0.514 | Val loss=2.241, acc=0.137, rank=1.00
+2025-07-03 23:55:58,846 - INFO - densenet121 Train loss=0.611, acc=0.622 | Val loss=2.829, acc=0.137, rank=1.00
+2025-07-03 23:56:28,620 - INFO - efficientnet3d Train loss=3.043, acc=0.358 | Val loss=2.522, acc=0.096, rank=1.00
+2025-07-03 23:56:28,626 - INFO - ===== Epoch 4/200 =====
+2025-07-03 23:57:06,389 - INFO - resnet34 Train loss=0.637, acc=0.601 | Val loss=2.743, acc=0.205, rank=1.00
+2025-07-03 23:57:42,051 - INFO - Using device: cuda:0
+2025-07-03 23:57:42,051 - INFO - Loading patients.json...
+2025-07-03 23:57:42,054 - INFO - Extracting cases from patient data...
+2025-07-03 23:57:42,056 - INFO - train dataset: 288 cases
+2025-07-03 23:57:42,056 - INFO - Class distribution: {3: 188, 2: 65, 0: 19, 1: 16}
+2025-07-03 23:57:42,056 - INFO - Loading cached data from cache/cached_volumes_train.pkl
+2025-07-03 23:57:53,202 - INFO - Loaded 288 cached volumes
+2025-07-03 23:57:53,203 - INFO - Loading patients.json...
+2025-07-03 23:57:53,204 - INFO - Extracting cases from patient data...
+2025-07-03 23:57:53,205 - INFO - val dataset: 73 cases
+2025-07-03 23:57:53,205 - INFO - Class distribution: {3: 42, 2: 20, 0: 7, 1: 4}
+2025-07-03 23:57:53,206 - INFO - Loading cached data from cache/cached_volumes_val.pkl
+2025-07-03 23:57:55,976 - INFO - Loaded 73 cached volumes
+2025-07-03 23:57:57,072 - INFO - ResNet34_3D loaded 197 layers from '/home/ws5/Desktop/3D CNN/dummy_path/models--TencentMedicalNet--MedicalNet-Resnet34/snapshots/88ab6700282025f59006c121d60a365c9ae6ba84/resnet_34_23dataset.pth'
+2025-07-03 23:57:57,456 - INFO - DenseNet121_3D loaded 25 layers from '/home/ws5/Desktop/3D CNN/dummy_path/densenet121_imagenet_alternative.pth'
+2025-07-03 23:57:57,756 - INFO - EfficientNet3D loaded 10 layers from '/home/ws5/Desktop/3D CNN/dummy_path/efficientnet_b3_imagenet.pth'
+2025-07-03 23:57:57,790 - INFO - ===== Epoch 1/200 =====
+2025-07-03 23:59:13,399 - INFO - resnet34 TrainLoss=0.744 | ValLoss=16.300 | MacroF1=0.026 | MacroAP=0.274 | MacroROC=0.540 | AvgRank=1.00
+2025-07-03 23:59:36,054 - INFO - densenet121 TrainLoss=0.831 | ValLoss=1.724 | MacroF1=0.200 | MacroAP=0.509 | MacroROC=0.735 | AvgRank=1.00
+2025-07-04 00:00:04,749 - INFO - efficientnet3d TrainLoss=4.633 | ValLoss=2.279 | MacroF1=0.183 | MacroAP=0.249 | MacroROC=0.495 | AvgRank=1.00
+2025-07-04 00:00:04,757 - INFO - ===== Epoch 2/200 =====
+2025-07-04 00:00:45,356 - INFO - resnet34 TrainLoss=0.703 | ValLoss=4.114 | MacroF1=0.014 | MacroAP=0.283 | MacroROC=0.451 | AvgRank=1.00
+2025-07-04 00:01:11,624 - INFO - densenet121 TrainLoss=0.780 | ValLoss=3.987 | MacroF1=0.048 | MacroAP=0.348 | MacroROC=0.613 | AvgRank=1.00
+2025-07-04 00:01:40,917 - INFO - efficientnet3d TrainLoss=4.151 | ValLoss=1.633 | MacroF1=0.183 | MacroAP=0.247 | MacroROC=0.484 | AvgRank=1.00
+2025-07-04 00:01:40,925 - INFO - ===== Epoch 3/200 =====
+2025-07-04 00:02:18,730 - INFO - resnet34 TrainLoss=0.794 | ValLoss=2.397 | MacroF1=0.049 | MacroAP=0.331 | MacroROC=0.639 | AvgRank=1.00
+2025-07-04 00:02:40,760 - INFO - densenet121 TrainLoss=0.676 | ValLoss=1.930 | MacroF1=0.197 | MacroAP=0.474 | MacroROC=0.733 | AvgRank=1.00
+2025-07-04 00:03:09,023 - INFO - efficientnet3d TrainLoss=3.590 | ValLoss=1.926 | MacroF1=0.044 | MacroAP=0.289 | MacroROC=0.581 | AvgRank=1.00
+2025-07-04 00:03:09,032 - INFO - ===== Epoch 4/200 =====
+2025-07-04 00:03:49,346 - INFO - resnet34 TrainLoss=0.740 | ValLoss=2.299 | MacroF1=0.084 | MacroAP=0.331 | MacroROC=0.596 | AvgRank=1.00
+2025-07-04 00:04:10,848 - INFO - densenet121 TrainLoss=0.617 | ValLoss=2.404 | MacroF1=0.099 | MacroAP=0.424 | MacroROC=0.699 | AvgRank=1.00
+2025-07-04 00:04:40,198 - INFO - efficientnet3d TrainLoss=2.999 | ValLoss=2.010 | MacroF1=0.044 | MacroAP=0.237 | MacroROC=0.401 | AvgRank=1.00
+2025-07-04 00:04:40,206 - INFO - ===== Epoch 5/200 =====
+2025-07-04 00:05:19,807 - INFO - resnet34 TrainLoss=0.680 | ValLoss=2.494 | MacroF1=0.137 | MacroAP=0.376 | MacroROC=0.594 | AvgRank=1.00
+2025-07-04 00:05:41,596 - INFO - densenet121 TrainLoss=0.594 | ValLoss=2.176 | MacroF1=0.224 | MacroAP=0.463 | MacroROC=0.709 | AvgRank=1.00
+2025-07-04 00:06:10,240 - INFO - efficientnet3d TrainLoss=2.499 | ValLoss=2.490 | MacroF1=0.044 | MacroAP=0.261 | MacroROC=0.472 | AvgRank=1.00
+2025-07-04 00:06:10,247 - INFO - ===== Epoch 6/200 =====
+2025-07-04 00:06:50,245 - INFO - resnet34 TrainLoss=0.670 | ValLoss=3.960 | MacroF1=0.029 | MacroAP=0.288 | MacroROC=0.543 | AvgRank=1.00
+2025-07-04 00:07:12,064 - INFO - densenet121 TrainLoss=0.552 | ValLoss=1.791 | MacroF1=0.318 | MacroAP=0.525 | MacroROC=0.720 | AvgRank=1.00
+2025-07-04 00:07:44,132 - INFO - efficientnet3d TrainLoss=2.437 | ValLoss=2.527 | MacroF1=0.044 | MacroAP=0.247 | MacroROC=0.453 | AvgRank=1.00
+2025-07-04 00:07:44,138 - INFO - ===== Epoch 7/200 =====
+2025-07-04 00:08:25,012 - INFO - resnet34 TrainLoss=0.637 | ValLoss=2.936 | MacroF1=0.133 | MacroAP=0.449 | MacroROC=0.668 | AvgRank=1.00
+2025-07-04 00:08:48,192 - INFO - densenet121 TrainLoss=0.604 | ValLoss=2.700 | MacroF1=0.172 | MacroAP=0.409 | MacroROC=0.659 | AvgRank=1.00
+2025-07-04 00:09:17,175 - INFO - efficientnet3d TrainLoss=2.129 | ValLoss=2.567 | MacroF1=0.044 | MacroAP=0.293 | MacroROC=0.562 | AvgRank=1.00
+2025-07-04 00:09:17,181 - INFO - ===== Epoch 8/200 =====
+2025-07-04 00:09:56,492 - INFO - resnet34 TrainLoss=0.681 | ValLoss=2.915 | MacroF1=0.161 | MacroAP=0.410 | MacroROC=0.646 | AvgRank=1.00
+2025-07-04 00:10:19,295 - INFO - densenet121 TrainLoss=0.536 | ValLoss=2.846 | MacroF1=0.199 | MacroAP=0.393 | MacroROC=0.667 | AvgRank=1.00
+2025-07-04 00:10:49,242 - INFO - efficientnet3d TrainLoss=2.180 | ValLoss=3497.677 | MacroF1=0.044 | MacroAP=0.264 | MacroROC=0.508 | AvgRank=1.00
+2025-07-04 00:10:49,248 - INFO - ===== Epoch 9/200 =====
+2025-07-04 00:11:30,102 - INFO - resnet34 TrainLoss=0.647 | ValLoss=2.536 | MacroF1=0.106 | MacroAP=0.425 | MacroROC=0.657 | AvgRank=1.00
+2025-07-04 00:11:52,644 - INFO - densenet121 TrainLoss=0.475 | ValLoss=1.862 | MacroF1=0.256 | MacroAP=0.510 | MacroROC=0.754 | AvgRank=1.00
+2025-07-04 00:12:21,325 - INFO - efficientnet3d TrainLoss=2.218 | ValLoss=191.378 | MacroF1=0.020 | MacroAP=0.274 | MacroROC=0.433 | AvgRank=1.00
+2025-07-04 00:12:21,333 - INFO - ===== Epoch 10/200 =====
+2025-07-04 00:13:00,165 - INFO - resnet34 TrainLoss=0.584 | ValLoss=2.742 | MacroF1=0.083 | MacroAP=0.430 | MacroROC=0.629 | AvgRank=1.00
+2025-07-04 00:13:20,660 - INFO - densenet121 TrainLoss=0.454 | ValLoss=2.428 | MacroF1=0.288 | MacroAP=0.473 | MacroROC=0.749 | AvgRank=1.00
+2025-07-04 00:13:50,399 - INFO - efficientnet3d TrainLoss=2.447 | ValLoss=101.569 | MacroF1=0.026 | MacroAP=0.251 | MacroROC=0.498 | AvgRank=1.00
+2025-07-04 00:13:50,405 - INFO - ===== Epoch 11/200 =====
+2025-07-04 00:14:30,484 - INFO - resnet34 TrainLoss=0.636 | ValLoss=2.725 | MacroF1=0.105 | MacroAP=0.380 | MacroROC=0.653 | AvgRank=1.00
+2025-07-04 00:14:52,878 - INFO - densenet121 TrainLoss=0.530 | ValLoss=1.903 | MacroF1=0.342 | MacroAP=0.442 | MacroROC=0.708 | AvgRank=1.00
+2025-07-04 00:15:24,216 - INFO - efficientnet3d TrainLoss=2.206 | ValLoss=2295.041 | MacroF1=0.068 | MacroAP=0.261 | MacroROC=0.506 | AvgRank=1.00
+2025-07-04 00:15:24,224 - INFO - ===== Epoch 12/200 =====
+2025-07-04 00:16:03,904 - INFO - resnet34 TrainLoss=0.607 | ValLoss=4.515 | MacroF1=0.066 | MacroAP=0.345 | MacroROC=0.624 | AvgRank=1.00
+2025-07-04 00:16:25,646 - INFO - densenet121 TrainLoss=0.460 | ValLoss=2.351 | MacroF1=0.301 | MacroAP=0.464 | MacroROC=0.730 | AvgRank=1.00
+2025-07-04 00:16:54,268 - INFO - efficientnet3d TrainLoss=2.164 | ValLoss=320.212 | MacroF1=0.080 | MacroAP=0.255 | MacroROC=0.416 | AvgRank=1.00
+2025-07-04 00:16:54,274 - INFO - ===== Epoch 13/200 =====
+2025-07-04 00:17:36,782 - INFO - resnet34 TrainLoss=0.642 | ValLoss=2.465 | MacroF1=0.126 | MacroAP=0.489 | MacroROC=0.650 | AvgRank=1.00
+2025-07-04 00:18:00,600 - INFO - densenet121 TrainLoss=0.455 | ValLoss=1.936 | MacroF1=0.274 | MacroAP=0.451 | MacroROC=0.742 | AvgRank=1.00
+2025-07-04 00:18:29,773 - INFO - efficientnet3d TrainLoss=2.081 | ValLoss=30.096 | MacroF1=0.073 | MacroAP=0.293 | MacroROC=0.528 | AvgRank=1.00
+2025-07-04 00:18:29,779 - INFO - ===== Epoch 14/200 =====
+2025-07-04 00:19:08,671 - INFO - resnet34 TrainLoss=0.556 | ValLoss=2.594 | MacroF1=0.241 | MacroAP=0.476 | MacroROC=0.714 | AvgRank=1.00
+2025-07-04 00:19:31,684 - INFO - densenet121 TrainLoss=0.439 | ValLoss=1.692 | MacroF1=0.312 | MacroAP=0.540 | MacroROC=0.744 | AvgRank=1.00
+2025-07-04 00:20:01,937 - INFO - efficientnet3d TrainLoss=1.895 | ValLoss=26.670 | MacroF1=0.099 | MacroAP=0.272 | MacroROC=0.467 | AvgRank=1.00
+2025-07-04 00:20:01,943 - INFO - ===== Epoch 15/200 =====
+2025-07-04 00:20:40,694 - INFO - resnet34 TrainLoss=0.525 | ValLoss=2.180 | MacroF1=0.243 | MacroAP=0.425 | MacroROC=0.709 | AvgRank=1.00
+2025-07-04 00:21:01,839 - INFO - densenet121 TrainLoss=0.427 | ValLoss=2.117 | MacroF1=0.328 | MacroAP=0.473 | MacroROC=0.729 | AvgRank=1.00
+2025-07-04 00:21:31,283 - INFO - efficientnet3d TrainLoss=1.980 | ValLoss=24.849 | MacroF1=0.083 | MacroAP=0.278 | MacroROC=0.543 | AvgRank=1.00
+2025-07-04 00:21:31,289 - INFO - ===== Epoch 16/200 =====
+2025-07-04 00:22:11,922 - INFO - resnet34 TrainLoss=0.479 | ValLoss=2.288 | MacroF1=0.320 | MacroAP=0.399 | MacroROC=0.716 | AvgRank=1.00
+2025-07-04 00:22:34,452 - INFO - densenet121 TrainLoss=0.399 | ValLoss=2.459 | MacroF1=0.301 | MacroAP=0.430 | MacroROC=0.700 | AvgRank=1.00
+2025-07-04 00:23:02,899 - INFO - efficientnet3d TrainLoss=1.784 | ValLoss=152.993 | MacroF1=0.044 | MacroAP=0.274 | MacroROC=0.509 | AvgRank=1.00
+2025-07-04 00:23:02,905 - INFO - ===== Epoch 17/200 =====
+2025-07-04 00:23:47,169 - INFO - resnet34 TrainLoss=0.460 | ValLoss=4.230 | MacroF1=0.161 | MacroAP=0.453 | MacroROC=0.679 | AvgRank=1.00
+2025-07-04 00:24:10,972 - INFO - densenet121 TrainLoss=0.419 | ValLoss=2.208 | MacroF1=0.301 | MacroAP=0.428 | MacroROC=0.710 | AvgRank=1.00
+2025-07-04 00:24:42,528 - INFO - efficientnet3d TrainLoss=1.678 | ValLoss=41.067 | MacroF1=0.053 | MacroAP=0.252 | MacroROC=0.509 | AvgRank=1.00
+2025-07-04 00:24:42,534 - INFO - ===== Epoch 18/200 =====
+2025-07-04 00:25:23,143 - INFO - resnet34 TrainLoss=0.494 | ValLoss=2.736 | MacroF1=0.234 | MacroAP=0.441 | MacroROC=0.705 | AvgRank=1.00
+2025-07-04 00:25:44,991 - INFO - densenet121 TrainLoss=0.286 | ValLoss=2.232 | MacroF1=0.317 | MacroAP=0.541 | MacroROC=0.765 | AvgRank=1.00
+2025-07-04 00:26:14,213 - INFO - efficientnet3d TrainLoss=1.682 | ValLoss=10.635 | MacroF1=0.047 | MacroAP=0.277 | MacroROC=0.462 | AvgRank=1.00
+2025-07-04 00:26:14,219 - INFO - ===== Epoch 19/200 =====
+2025-07-04 00:26:51,297 - INFO - resnet34 TrainLoss=0.485 | ValLoss=2.888 | MacroF1=0.214 | MacroAP=0.525 | MacroROC=0.711 | AvgRank=1.00
+2025-07-04 00:27:15,783 - INFO - densenet121 TrainLoss=0.328 | ValLoss=2.005 | MacroF1=0.401 | MacroAP=0.538 | MacroROC=0.741 | AvgRank=1.00
+2025-07-04 00:27:42,175 - INFO - efficientnet3d TrainLoss=1.346 | ValLoss=6.896 | MacroF1=0.085 | MacroAP=0.279 | MacroROC=0.547 | AvgRank=1.00
+2025-07-04 00:27:42,181 - INFO - ===== Epoch 20/200 =====
+2025-07-04 00:28:22,433 - INFO - resnet34 TrainLoss=0.555 | ValLoss=2.542 | MacroF1=0.266 | MacroAP=0.496 | MacroROC=0.737 | AvgRank=1.00
+2025-07-04 00:28:44,602 - INFO - densenet121 TrainLoss=0.313 | ValLoss=1.934 | MacroF1=0.309 | MacroAP=0.582 | MacroROC=0.764 | AvgRank=1.00
+2025-07-04 00:29:14,221 - INFO - efficientnet3d TrainLoss=1.355 | ValLoss=28.988 | MacroF1=0.095 | MacroAP=0.315 | MacroROC=0.607 | AvgRank=1.00
+2025-07-04 00:29:14,227 - INFO - ===== Epoch 21/200 =====
+2025-07-04 00:29:54,197 - INFO - resnet34 TrainLoss=0.473 | ValLoss=2.194 | MacroF1=0.292 | MacroAP=0.534 | MacroROC=0.770 | AvgRank=1.00
+2025-07-04 00:30:17,170 - INFO - densenet121 TrainLoss=0.309 | ValLoss=2.173 | MacroF1=0.304 | MacroAP=0.496 | MacroROC=0.741 | AvgRank=1.00
+2025-07-04 00:30:46,661 - INFO - efficientnet3d TrainLoss=1.168 | ValLoss=51.862 | MacroF1=0.156 | MacroAP=0.323 | MacroROC=0.607 | AvgRank=1.00
+2025-07-04 00:30:46,667 - INFO - ===== Epoch 22/200 =====
+2025-07-04 00:31:28,520 - INFO - resnet34 TrainLoss=0.354 | ValLoss=3.094 | MacroF1=0.265 | MacroAP=0.526 | MacroROC=0.722 | AvgRank=1.00
+2025-07-04 00:31:50,289 - INFO - densenet121 TrainLoss=0.370 | ValLoss=1.922 | MacroF1=0.348 | MacroAP=0.548 | MacroROC=0.745 | AvgRank=1.00
+2025-07-04 00:32:21,782 - INFO - efficientnet3d TrainLoss=1.406 | ValLoss=82.665 | MacroF1=0.090 | MacroAP=0.267 | MacroROC=0.548 | AvgRank=1.00
+2025-07-04 00:32:21,788 - INFO - ===== Epoch 23/200 =====
+2025-07-04 00:33:01,963 - INFO - resnet34 TrainLoss=0.413 | ValLoss=2.590 | MacroF1=0.279 | MacroAP=0.526 | MacroROC=0.739 | AvgRank=1.00
+2025-07-04 00:33:24,584 - INFO - densenet121 TrainLoss=0.335 | ValLoss=1.897 | MacroF1=0.301 | MacroAP=0.515 | MacroROC=0.745 | AvgRank=1.00
+2025-07-04 00:33:55,176 - INFO - efficientnet3d TrainLoss=1.132 | ValLoss=56.165 | MacroF1=0.044 | MacroAP=0.273 | MacroROC=0.501 | AvgRank=1.00
+2025-07-04 00:33:55,182 - INFO - ===== Epoch 24/200 =====
+2025-07-04 00:34:34,033 - INFO - resnet34 TrainLoss=0.410 | ValLoss=3.172 | MacroF1=0.302 | MacroAP=0.532 | MacroROC=0.726 | AvgRank=1.00
+2025-07-04 00:34:57,031 - INFO - densenet121 TrainLoss=0.300 | ValLoss=1.844 | MacroF1=0.316 | MacroAP=0.589 | MacroROC=0.756 | AvgRank=1.00
+2025-07-04 00:35:26,177 - INFO - efficientnet3d TrainLoss=1.152 | ValLoss=80.845 | MacroF1=0.051 | MacroAP=0.260 | MacroROC=0.520 | AvgRank=1.00
+2025-07-04 00:35:26,184 - INFO - ===== Epoch 25/200 =====
+2025-07-04 00:36:08,228 - INFO - resnet34 TrainLoss=0.422 | ValLoss=2.479 | MacroF1=0.271 | MacroAP=0.544 | MacroROC=0.769 | AvgRank=1.00
+2025-07-04 00:36:31,544 - INFO - densenet121 TrainLoss=0.261 | ValLoss=1.935 | MacroF1=0.354 | MacroAP=0.597 | MacroROC=0.761 | AvgRank=1.00
+2025-07-04 00:36:58,477 - INFO - efficientnet3d TrainLoss=1.132 | ValLoss=63.479 | MacroF1=0.071 | MacroAP=0.273 | MacroROC=0.511 | AvgRank=1.00
+2025-07-04 00:36:58,482 - INFO - ===== Epoch 26/200 =====
+2025-07-04 00:37:40,683 - INFO - resnet34 TrainLoss=0.484 | ValLoss=2.273 | MacroF1=0.269 | MacroAP=0.554 | MacroROC=0.759 | AvgRank=1.00
+2025-07-04 00:38:03,439 - INFO - densenet121 TrainLoss=0.296 | ValLoss=1.925 | MacroF1=0.310 | MacroAP=0.612 | MacroROC=0.769 | AvgRank=1.00
+2025-07-04 00:38:31,511 - INFO - efficientnet3d TrainLoss=1.119 | ValLoss=54.916 | MacroF1=0.089 | MacroAP=0.262 | MacroROC=0.519 | AvgRank=1.00
+2025-07-04 00:38:31,517 - INFO - ===== Epoch 27/200 =====
+2025-07-04 00:39:11,036 - INFO - resnet34 TrainLoss=0.386 | ValLoss=2.331 | MacroF1=0.271 | MacroAP=0.557 | MacroROC=0.764 | AvgRank=1.00
+2025-07-04 00:39:33,230 - INFO - densenet121 TrainLoss=0.312 | ValLoss=1.973 | MacroF1=0.354 | MacroAP=0.586 | MacroROC=0.764 | AvgRank=1.00
+2025-07-04 00:40:02,043 - INFO - efficientnet3d TrainLoss=1.145 | ValLoss=43.807 | MacroF1=0.079 | MacroAP=0.267 | MacroROC=0.525 | AvgRank=1.00
+2025-07-04 00:40:02,049 - INFO - ===== Epoch 28/200 =====
+2025-07-04 00:40:42,395 - INFO - resnet34 TrainLoss=0.398 | ValLoss=2.371 | MacroF1=0.305 | MacroAP=0.569 | MacroROC=0.766 | AvgRank=1.00
+2025-07-04 00:41:05,583 - INFO - densenet121 TrainLoss=0.236 | ValLoss=1.910 | MacroF1=0.358 | MacroAP=0.620 | MacroROC=0.768 | AvgRank=1.00
+2025-07-04 00:41:33,376 - INFO - efficientnet3d TrainLoss=1.138 | ValLoss=55.656 | MacroF1=0.089 | MacroAP=0.262 | MacroROC=0.528 | AvgRank=1.00
+2025-07-04 00:41:33,382 - INFO - ===== Epoch 29/200 =====
+2025-07-04 00:42:12,637 - INFO - resnet34 TrainLoss=0.341 | ValLoss=2.417 | MacroF1=0.261 | MacroAP=0.567 | MacroROC=0.762 | AvgRank=1.00
+2025-07-04 00:42:32,410 - INFO - densenet121 TrainLoss=0.197 | ValLoss=1.908 | MacroF1=0.346 | MacroAP=0.611 | MacroROC=0.766 | AvgRank=1.00
+2025-07-04 00:43:00,906 - INFO - efficientnet3d TrainLoss=1.127 | ValLoss=57.818 | MacroF1=0.089 | MacroAP=0.260 | MacroROC=0.526 | AvgRank=1.00
+2025-07-04 00:43:00,912 - INFO - ===== Epoch 30/200 =====
+2025-07-04 00:43:42,436 - INFO - resnet34 TrainLoss=0.407 | ValLoss=2.293 | MacroF1=0.271 | MacroAP=0.553 | MacroROC=0.756 | AvgRank=1.00
+2025-07-04 00:44:05,969 - INFO - densenet121 TrainLoss=0.215 | ValLoss=1.951 | MacroF1=0.367 | MacroAP=0.617 | MacroROC=0.765 | AvgRank=1.00
+2025-07-04 00:44:34,329 - INFO - efficientnet3d TrainLoss=1.143 | ValLoss=52.634 | MacroF1=0.089 | MacroAP=0.266 | MacroROC=0.529 | AvgRank=1.00
+2025-07-04 00:44:34,335 - INFO - ===== Epoch 31/200 =====
+2025-07-04 00:45:14,223 - INFO - resnet34 TrainLoss=0.576 | ValLoss=2.937 | MacroF1=0.102 | MacroAP=0.469 | MacroROC=0.680 | AvgRank=1.00
+2025-07-04 00:45:34,698 - INFO - densenet121 TrainLoss=0.405 | ValLoss=1.820 | MacroF1=0.271 | MacroAP=0.491 | MacroROC=0.767 | AvgRank=1.00
+2025-07-04 00:46:04,654 - INFO - efficientnet3d TrainLoss=1.348 | ValLoss=67.906 | MacroF1=0.044 | MacroAP=0.282 | MacroROC=0.505 | AvgRank=1.00
+2025-07-04 00:46:04,660 - INFO - ===== Epoch 32/200 =====
+2025-07-04 00:46:45,442 - INFO - resnet34 TrainLoss=0.503 | ValLoss=2.769 | MacroF1=0.261 | MacroAP=0.407 | MacroROC=0.695 | AvgRank=1.00
+2025-07-04 00:47:08,306 - INFO - densenet121 TrainLoss=0.457 | ValLoss=2.645 | MacroF1=0.244 | MacroAP=0.455 | MacroROC=0.748 | AvgRank=1.00
+2025-07-04 00:47:36,492 - INFO - efficientnet3d TrainLoss=1.429 | ValLoss=1654.595 | MacroF1=0.044 | MacroAP=0.250 | MacroROC=0.500 | AvgRank=1.00
+2025-07-04 00:47:36,498 - INFO - ===== Epoch 33/200 =====
+2025-07-04 00:48:15,249 - INFO - resnet34 TrainLoss=0.540 | ValLoss=2.312 | MacroF1=0.189 | MacroAP=0.454 | MacroROC=0.684 | AvgRank=1.00
+2025-07-04 00:48:38,671 - INFO - densenet121 TrainLoss=0.401 | ValLoss=2.039 | MacroF1=0.286 | MacroAP=0.506 | MacroROC=0.715 | AvgRank=1.00
+2025-07-04 00:49:10,222 - INFO - efficientnet3d TrainLoss=1.393 | ValLoss=334.817 | MacroF1=0.044 | MacroAP=0.250 | MacroROC=0.500 | AvgRank=1.00
+2025-07-04 00:49:10,228 - INFO - ===== Epoch 34/200 =====
+2025-07-04 00:49:52,079 - INFO - resnet34 TrainLoss=0.441 | ValLoss=2.681 | MacroF1=0.211 | MacroAP=0.426 | MacroROC=0.683 | AvgRank=1.00
+2025-07-04 00:50:13,814 - INFO - densenet121 TrainLoss=0.344 | ValLoss=1.968 | MacroF1=0.358 | MacroAP=0.565 | MacroROC=0.744 | AvgRank=1.00
+2025-07-04 00:50:44,036 - INFO - efficientnet3d TrainLoss=1.277 | ValLoss=94.980 | MacroF1=0.183 | MacroAP=0.286 | MacroROC=0.556 | AvgRank=1.00
+2025-07-04 00:50:44,042 - INFO - ===== Epoch 35/200 =====
+2025-07-04 00:51:24,633 - INFO - resnet34 TrainLoss=0.522 | ValLoss=3.823 | MacroF1=0.183 | MacroAP=0.436 | MacroROC=0.665 | AvgRank=1.00
+2025-07-04 00:51:45,544 - INFO - densenet121 TrainLoss=0.436 | ValLoss=2.612 | MacroF1=0.203 | MacroAP=0.466 | MacroROC=0.709 | AvgRank=1.00
+2025-07-04 00:52:12,681 - INFO - efficientnet3d TrainLoss=1.431 | ValLoss=42.798 | MacroF1=0.155 | MacroAP=0.262 | MacroROC=0.480 | AvgRank=1.00
+2025-07-04 00:52:12,687 - INFO - ===== Epoch 36/200 =====
+2025-07-04 00:52:55,440 - INFO - resnet34 TrainLoss=0.459 | ValLoss=2.413 | MacroF1=0.341 | MacroAP=0.416 | MacroROC=0.713 | AvgRank=1.00
+2025-07-04 00:53:17,342 - INFO - densenet121 TrainLoss=0.391 | ValLoss=1.924 | MacroF1=0.288 | MacroAP=0.427 | MacroROC=0.737 | AvgRank=1.00
+2025-07-04 00:53:48,418 - INFO - efficientnet3d TrainLoss=1.196 | ValLoss=6.058 | MacroF1=0.026 | MacroAP=0.274 | MacroROC=0.491 | AvgRank=1.00
+2025-07-04 00:53:48,425 - INFO - ===== Epoch 37/200 =====
+2025-07-04 00:54:27,886 - INFO - resnet34 TrainLoss=0.458 | ValLoss=3.249 | MacroF1=0.226 | MacroAP=0.469 | MacroROC=0.671 | AvgRank=1.00
+2025-07-04 00:54:51,147 - INFO - densenet121 TrainLoss=0.391 | ValLoss=1.958 | MacroF1=0.273 | MacroAP=0.451 | MacroROC=0.744 | AvgRank=1.00
+2025-07-04 00:55:20,773 - INFO - efficientnet3d TrainLoss=1.165 | ValLoss=47.642 | MacroF1=0.026 | MacroAP=0.265 | MacroROC=0.539 | AvgRank=1.00
+2025-07-04 00:55:20,779 - INFO - ===== Epoch 38/200 =====
+2025-07-04 00:55:59,784 - INFO - resnet34 TrainLoss=0.430 | ValLoss=3.441 | MacroF1=0.208 | MacroAP=0.474 | MacroROC=0.754 | AvgRank=1.00
+2025-07-04 00:56:20,704 - INFO - densenet121 TrainLoss=0.413 | ValLoss=1.965 | MacroF1=0.360 | MacroAP=0.546 | MacroROC=0.761 | AvgRank=1.00
+2025-07-04 00:56:52,976 - INFO - efficientnet3d TrainLoss=1.187 | ValLoss=3.497 | MacroF1=0.086 | MacroAP=0.324 | MacroROC=0.567 | AvgRank=1.00
+2025-07-04 00:56:52,984 - INFO - ===== Epoch 39/200 =====
+2025-07-04 00:57:33,127 - INFO - resnet34 TrainLoss=0.466 | ValLoss=2.413 | MacroF1=0.372 | MacroAP=0.501 | MacroROC=0.769 | AvgRank=1.00
+2025-07-04 00:57:55,674 - INFO - densenet121 TrainLoss=0.367 | ValLoss=2.272 | MacroF1=0.259 | MacroAP=0.405 | MacroROC=0.728 | AvgRank=1.00
+2025-07-04 00:58:23,625 - INFO - efficientnet3d TrainLoss=1.032 | ValLoss=14.463 | MacroF1=0.024 | MacroAP=0.252 | MacroROC=0.402 | AvgRank=1.00
+2025-07-04 00:58:23,631 - INFO - ===== Epoch 40/200 =====
+2025-07-04 00:59:05,887 - INFO - resnet34 TrainLoss=0.400 | ValLoss=3.213 | MacroF1=0.313 | MacroAP=0.414 | MacroROC=0.687 | AvgRank=1.00
+2025-07-04 00:59:28,863 - INFO - densenet121 TrainLoss=0.327 | ValLoss=1.916 | MacroF1=0.383 | MacroAP=0.559 | MacroROC=0.738 | AvgRank=1.00
+2025-07-04 00:59:59,031 - INFO - efficientnet3d TrainLoss=0.993 | ValLoss=3.115 | MacroF1=0.044 | MacroAP=0.317 | MacroROC=0.539 | AvgRank=1.00
+2025-07-04 00:59:59,037 - INFO - ===== Epoch 41/200 =====
+2025-07-04 01:00:37,980 - INFO - resnet34 TrainLoss=0.412 | ValLoss=2.152 | MacroF1=0.262 | MacroAP=0.403 | MacroROC=0.687 | AvgRank=1.00
+2025-07-04 01:00:59,440 - INFO - densenet121 TrainLoss=0.313 | ValLoss=2.156 | MacroF1=0.248 | MacroAP=0.472 | MacroROC=0.712 | AvgRank=1.00
+2025-07-04 01:01:27,952 - INFO - efficientnet3d TrainLoss=0.971 | ValLoss=2.473 | MacroF1=0.044 | MacroAP=0.318 | MacroROC=0.513 | AvgRank=1.00
+2025-07-04 01:01:27,958 - INFO - ===== Epoch 42/200 =====
+2025-07-04 01:02:07,649 - INFO - resnet34 TrainLoss=0.448 | ValLoss=2.054 | MacroF1=0.328 | MacroAP=0.486 | MacroROC=0.719 | AvgRank=1.00
+2025-07-04 01:02:30,711 - INFO - densenet121 TrainLoss=0.281 | ValLoss=2.213 | MacroF1=0.319 | MacroAP=0.535 | MacroROC=0.761 | AvgRank=1.00
+2025-07-04 01:03:02,068 - INFO - efficientnet3d TrainLoss=0.924 | ValLoss=3.327 | MacroF1=0.124 | MacroAP=0.251 | MacroROC=0.533 | AvgRank=1.00
+2025-07-04 01:03:02,074 - INFO - ===== Epoch 43/200 =====
+2025-07-04 01:03:42,071 - INFO - resnet34 TrainLoss=0.369 | ValLoss=4.047 | MacroF1=0.175 | MacroAP=0.401 | MacroROC=0.673 | AvgRank=1.00
+2025-07-04 01:04:04,599 - INFO - densenet121 TrainLoss=0.357 | ValLoss=2.369 | MacroF1=0.276 | MacroAP=0.491 | MacroROC=0.744 | AvgRank=1.00
+2025-07-04 01:04:33,850 - INFO - efficientnet3d TrainLoss=0.909 | ValLoss=2.592 | MacroF1=0.092 | MacroAP=0.300 | MacroROC=0.538 | AvgRank=1.00
+2025-07-04 01:04:33,855 - INFO - ===== Epoch 44/200 =====
+2025-07-04 01:05:18,005 - INFO - resnet34 TrainLoss=0.346 | ValLoss=2.399 | MacroF1=0.438 | MacroAP=0.470 | MacroROC=0.750 | AvgRank=1.00
+2025-07-04 01:05:39,792 - INFO - densenet121 TrainLoss=0.302 | ValLoss=1.995 | MacroF1=0.359 | MacroAP=0.530 | MacroROC=0.735 | AvgRank=1.00
+2025-07-04 01:06:11,294 - INFO - efficientnet3d TrainLoss=0.865 | ValLoss=1.916 | MacroF1=0.217 | MacroAP=0.506 | MacroROC=0.668 | AvgRank=1.00
+2025-07-04 01:06:11,300 - INFO - ===== Epoch 45/200 =====
+2025-07-04 01:06:51,484 - INFO - resnet34 TrainLoss=0.334 | ValLoss=2.117 | MacroF1=0.331 | MacroAP=0.511 | MacroROC=0.735 | AvgRank=1.00
+2025-07-04 01:07:13,221 - INFO - densenet121 TrainLoss=0.341 | ValLoss=2.031 | MacroF1=0.342 | MacroAP=0.519 | MacroROC=0.759 | AvgRank=1.00
+2025-07-04 01:07:45,338 - INFO - efficientnet3d TrainLoss=0.952 | ValLoss=2.498 | MacroF1=0.186 | MacroAP=0.391 | MacroROC=0.540 | AvgRank=1.00
+2025-07-04 01:07:45,344 - INFO - ===== Epoch 46/200 =====
+2025-07-04 01:08:25,616 - INFO - resnet34 TrainLoss=0.356 | ValLoss=2.653 | MacroF1=0.331 | MacroAP=0.521 | MacroROC=0.764 | AvgRank=1.00
+2025-07-04 01:08:48,629 - INFO - densenet121 TrainLoss=0.250 | ValLoss=2.019 | MacroF1=0.320 | MacroAP=0.501 | MacroROC=0.753 | AvgRank=1.00
+2025-07-04 01:09:16,202 - INFO - efficientnet3d TrainLoss=0.866 | ValLoss=3.102 | MacroF1=0.074 | MacroAP=0.331 | MacroROC=0.519 | AvgRank=1.00
+2025-07-04 01:09:16,208 - INFO - ===== Epoch 47/200 =====
+2025-07-04 01:09:56,714 - INFO - resnet34 TrainLoss=0.334 | ValLoss=2.667 | MacroF1=0.350 | MacroAP=0.487 | MacroROC=0.762 | AvgRank=1.00
+2025-07-04 01:10:19,540 - INFO - densenet121 TrainLoss=0.233 | ValLoss=2.121 | MacroF1=0.369 | MacroAP=0.532 | MacroROC=0.746 | AvgRank=1.00
+2025-07-04 01:10:50,393 - INFO - efficientnet3d TrainLoss=0.804 | ValLoss=2.350 | MacroF1=0.083 | MacroAP=0.378 | MacroROC=0.564 | AvgRank=1.00
+2025-07-04 01:10:50,401 - INFO - ===== Epoch 48/200 =====
+2025-07-04 01:11:31,027 - INFO - resnet34 TrainLoss=0.286 | ValLoss=2.672 | MacroF1=0.244 | MacroAP=0.470 | MacroROC=0.734 | AvgRank=1.00
+2025-07-04 01:11:53,777 - INFO - densenet121 TrainLoss=0.272 | ValLoss=1.940 | MacroF1=0.415 | MacroAP=0.494 | MacroROC=0.743 | AvgRank=1.00
+2025-07-04 01:12:23,225 - INFO - efficientnet3d TrainLoss=0.765 | ValLoss=2.034 | MacroF1=0.127 | MacroAP=0.423 | MacroROC=0.643 | AvgRank=1.00
+2025-07-04 01:12:23,231 - INFO - ===== Epoch 49/200 =====
+2025-07-04 01:13:03,088 - INFO - resnet34 TrainLoss=0.287 | ValLoss=4.324 | MacroF1=0.234 | MacroAP=0.430 | MacroROC=0.691 | AvgRank=1.00
+2025-07-04 01:13:23,625 - INFO - densenet121 TrainLoss=0.310 | ValLoss=2.463 | MacroF1=0.260 | MacroAP=0.393 | MacroROC=0.646 | AvgRank=1.00
+2025-07-04 01:13:53,014 - INFO - efficientnet3d TrainLoss=0.751 | ValLoss=2.374 | MacroF1=0.171 | MacroAP=0.382 | MacroROC=0.559 | AvgRank=1.00
+2025-07-04 01:13:53,021 - INFO - ===== Epoch 50/200 =====
+2025-07-04 01:14:33,450 - INFO - resnet34 TrainLoss=0.344 | ValLoss=2.339 | MacroF1=0.307 | MacroAP=0.481 | MacroROC=0.736 | AvgRank=1.00
+2025-07-04 01:14:56,683 - INFO - densenet121 TrainLoss=0.238 | ValLoss=1.795 | MacroF1=0.438 | MacroAP=0.460 | MacroROC=0.733 | AvgRank=1.00
+2025-07-04 01:15:27,279 - INFO - efficientnet3d TrainLoss=0.737 | ValLoss=2.220 | MacroF1=0.177 | MacroAP=0.434 | MacroROC=0.551 | AvgRank=1.00
+2025-07-04 01:15:27,288 - INFO - ===== Epoch 51/200 =====
+2025-07-04 01:16:09,305 - INFO - resnet34 TrainLoss=0.319 | ValLoss=2.267 | MacroF1=0.326 | MacroAP=0.536 | MacroROC=0.749 | AvgRank=1.00
+2025-07-04 01:16:31,041 - INFO - densenet121 TrainLoss=0.334 | ValLoss=1.714 | MacroF1=0.430 | MacroAP=0.615 | MacroROC=0.776 | AvgRank=1.00
+2025-07-04 01:17:02,048 - INFO - efficientnet3d TrainLoss=0.714 | ValLoss=1.993 | MacroF1=0.156 | MacroAP=0.368 | MacroROC=0.627 | AvgRank=1.00
+2025-07-04 01:17:02,055 - INFO - ===== Epoch 52/200 =====
+2025-07-04 01:17:41,154 - INFO - resnet34 TrainLoss=0.313 | ValLoss=2.310 | MacroF1=0.289 | MacroAP=0.514 | MacroROC=0.738 | AvgRank=1.00
+2025-07-04 01:18:02,756 - INFO - densenet121 TrainLoss=0.188 | ValLoss=1.801 | MacroF1=0.446 | MacroAP=0.553 | MacroROC=0.764 | AvgRank=1.00
+2025-07-04 01:18:33,755 - INFO - efficientnet3d TrainLoss=0.610 | ValLoss=1.819 | MacroF1=0.106 | MacroAP=0.559 | MacroROC=0.692 | AvgRank=1.00
+2025-07-04 01:18:33,762 - INFO - ===== Epoch 53/200 =====
+2025-07-04 01:19:14,041 - INFO - resnet34 TrainLoss=0.343 | ValLoss=2.323 | MacroF1=0.319 | MacroAP=0.450 | MacroROC=0.738 | AvgRank=1.00
+2025-07-04 01:19:35,929 - INFO - densenet121 TrainLoss=0.252 | ValLoss=1.944 | MacroF1=0.379 | MacroAP=0.600 | MacroROC=0.777 | AvgRank=1.00
+2025-07-04 01:20:06,294 - INFO - efficientnet3d TrainLoss=0.650 | ValLoss=1.956 | MacroF1=0.145 | MacroAP=0.435 | MacroROC=0.611 | AvgRank=1.00
+2025-07-04 01:20:06,300 - INFO - ===== Epoch 54/200 =====
+2025-07-04 01:20:48,635 - INFO - resnet34 TrainLoss=0.317 | ValLoss=2.041 | MacroF1=0.315 | MacroAP=0.527 | MacroROC=0.761 | AvgRank=1.00
+2025-07-04 01:21:09,560 - INFO - densenet121 TrainLoss=0.242 | ValLoss=1.840 | MacroF1=0.363 | MacroAP=0.460 | MacroROC=0.703 | AvgRank=1.00
+2025-07-04 01:21:39,347 - INFO - efficientnet3d TrainLoss=0.695 | ValLoss=2.087 | MacroF1=0.079 | MacroAP=0.425 | MacroROC=0.656 | AvgRank=1.00
+2025-07-04 01:21:39,353 - INFO - ===== Epoch 55/200 =====
+2025-07-04 01:22:17,629 - INFO - resnet34 TrainLoss=0.312 | ValLoss=2.215 | MacroF1=0.335 | MacroAP=0.495 | MacroROC=0.727 | AvgRank=1.00
+2025-07-04 01:22:40,265 - INFO - densenet121 TrainLoss=0.217 | ValLoss=1.829 | MacroF1=0.407 | MacroAP=0.532 | MacroROC=0.742 | AvgRank=1.00
+2025-07-04 01:23:09,840 - INFO - efficientnet3d TrainLoss=0.506 | ValLoss=2.191 | MacroF1=0.119 | MacroAP=0.421 | MacroROC=0.657 | AvgRank=1.00
+2025-07-04 01:23:09,847 - INFO - ===== Epoch 56/200 =====
+2025-07-04 01:23:49,897 - INFO - resnet34 TrainLoss=0.281 | ValLoss=2.318 | MacroF1=0.362 | MacroAP=0.518 | MacroROC=0.736 | AvgRank=1.00
+2025-07-04 01:24:12,726 - INFO - densenet121 TrainLoss=0.248 | ValLoss=1.952 | MacroF1=0.347 | MacroAP=0.471 | MacroROC=0.765 | AvgRank=1.00
+2025-07-04 01:24:38,646 - INFO - efficientnet3d TrainLoss=0.492 | ValLoss=2.365 | MacroF1=0.127 | MacroAP=0.361 | MacroROC=0.685 | AvgRank=1.00
+2025-07-04 01:24:38,652 - INFO - ===== Epoch 57/200 =====
+2025-07-04 01:25:18,415 - INFO - resnet34 TrainLoss=0.275 | ValLoss=2.452 | MacroF1=0.341 | MacroAP=0.510 | MacroROC=0.735 | AvgRank=1.00
+2025-07-04 01:25:42,046 - INFO - densenet121 TrainLoss=0.181 | ValLoss=1.859 | MacroF1=0.465 | MacroAP=0.517 | MacroROC=0.759 | AvgRank=1.00
+2025-07-04 01:26:14,409 - INFO - efficientnet3d TrainLoss=0.509 | ValLoss=2.407 | MacroF1=0.107 | MacroAP=0.367 | MacroROC=0.623 | AvgRank=1.00
+2025-07-04 01:26:14,415 - INFO - ===== Epoch 58/200 =====
+2025-07-04 01:26:55,454 - INFO - resnet34 TrainLoss=0.270 | ValLoss=2.031 | MacroF1=0.353 | MacroAP=0.549 | MacroROC=0.749 | AvgRank=1.00
+2025-07-04 01:27:17,056 - INFO - densenet121 TrainLoss=0.240 | ValLoss=1.973 | MacroF1=0.374 | MacroAP=0.564 | MacroROC=0.762 | AvgRank=1.00
+2025-07-04 01:27:48,959 - INFO - efficientnet3d TrainLoss=0.491 | ValLoss=1.991 | MacroF1=0.198 | MacroAP=0.363 | MacroROC=0.594 | AvgRank=1.00
+2025-07-04 01:27:48,965 - INFO - ===== Epoch 59/200 =====
+2025-07-04 01:28:28,436 - INFO - resnet34 TrainLoss=0.270 | ValLoss=2.212 | MacroF1=0.319 | MacroAP=0.504 | MacroROC=0.726 | AvgRank=1.00
+2025-07-04 01:28:50,514 - INFO - densenet121 TrainLoss=0.301 | ValLoss=1.701 | MacroF1=0.367 | MacroAP=0.567 | MacroROC=0.781 | AvgRank=1.00
+2025-07-04 01:29:19,936 - INFO - efficientnet3d TrainLoss=0.555 | ValLoss=1.780 | MacroF1=0.245 | MacroAP=0.380 | MacroROC=0.680 | AvgRank=1.00
+2025-07-04 01:29:19,942 - INFO - ===== Epoch 60/200 =====
+2025-07-04 01:29:58,631 - INFO - resnet34 TrainLoss=0.284 | ValLoss=2.447 | MacroF1=0.284 | MacroAP=0.509 | MacroROC=0.742 | AvgRank=1.00
+2025-07-04 01:30:20,805 - INFO - densenet121 TrainLoss=0.243 | ValLoss=1.732 | MacroF1=0.446 | MacroAP=0.552 | MacroROC=0.726 | AvgRank=1.00
+2025-07-04 01:30:52,226 - INFO - efficientnet3d TrainLoss=0.470 | ValLoss=2.057 | MacroF1=0.289 | MacroAP=0.457 | MacroROC=0.720 | AvgRank=1.00
+2025-07-04 01:30:52,232 - INFO - ===== Epoch 61/200 =====
+2025-07-04 01:31:35,543 - INFO - resnet34 TrainLoss=0.303 | ValLoss=2.487 | MacroF1=0.336 | MacroAP=0.462 | MacroROC=0.737 | AvgRank=1.00
+2025-07-04 01:31:56,024 - INFO - densenet121 TrainLoss=0.247 | ValLoss=1.896 | MacroF1=0.428 | MacroAP=0.545 | MacroROC=0.769 | AvgRank=1.00
+2025-07-04 01:32:24,654 - INFO - efficientnet3d TrainLoss=0.382 | ValLoss=2.169 | MacroF1=0.269 | MacroAP=0.455 | MacroROC=0.711 | AvgRank=1.00
+2025-07-04 01:32:24,660 - INFO - ===== Epoch 62/200 =====
+2025-07-04 01:33:04,146 - INFO - resnet34 TrainLoss=0.228 | ValLoss=2.518 | MacroF1=0.315 | MacroAP=0.474 | MacroROC=0.727 | AvgRank=1.00
+2025-07-04 01:33:26,854 - INFO - densenet121 TrainLoss=0.243 | ValLoss=1.855 | MacroF1=0.430 | MacroAP=0.557 | MacroROC=0.759 | AvgRank=1.00
+2025-07-04 01:33:54,748 - INFO - efficientnet3d TrainLoss=0.405 | ValLoss=2.483 | MacroF1=0.286 | MacroAP=0.407 | MacroROC=0.712 | AvgRank=1.00
+2025-07-04 01:33:54,754 - INFO - ===== Epoch 63/200 =====
+2025-07-04 01:34:33,554 - INFO - resnet34 TrainLoss=0.268 | ValLoss=2.549 | MacroF1=0.316 | MacroAP=0.486 | MacroROC=0.746 | AvgRank=1.00
+2025-07-04 01:34:58,198 - INFO - densenet121 TrainLoss=0.209 | ValLoss=1.964 | MacroF1=0.454 | MacroAP=0.498 | MacroROC=0.732 | AvgRank=1.00
+2025-07-04 01:35:27,466 - INFO - efficientnet3d TrainLoss=0.410 | ValLoss=2.979 | MacroF1=0.260 | MacroAP=0.466 | MacroROC=0.716 | AvgRank=1.00
+2025-07-04 01:35:27,472 - INFO - ===== Epoch 64/200 =====
+2025-07-04 01:36:06,339 - INFO - resnet34 TrainLoss=0.268 | ValLoss=2.417 | MacroF1=0.328 | MacroAP=0.501 | MacroROC=0.728 | AvgRank=1.00
+2025-07-04 01:36:27,544 - INFO - densenet121 TrainLoss=0.215 | ValLoss=1.779 | MacroF1=0.505 | MacroAP=0.542 | MacroROC=0.754 | AvgRank=1.00
+2025-07-04 01:36:56,633 - INFO - efficientnet3d TrainLoss=0.328 | ValLoss=2.712 | MacroF1=0.287 | MacroAP=0.415 | MacroROC=0.723 | AvgRank=1.00
+2025-07-04 01:36:56,639 - INFO - ===== Epoch 65/200 =====
+2025-07-04 01:37:41,803 - INFO - resnet34 TrainLoss=0.270 | ValLoss=2.109 | MacroF1=0.294 | MacroAP=0.493 | MacroROC=0.722 | AvgRank=1.00
+2025-07-04 01:38:03,759 - INFO - densenet121 TrainLoss=0.169 | ValLoss=1.900 | MacroF1=0.384 | MacroAP=0.514 | MacroROC=0.730 | AvgRank=1.00
+2025-07-04 01:38:31,198 - INFO - efficientnet3d TrainLoss=0.350 | ValLoss=2.435 | MacroF1=0.228 | MacroAP=0.525 | MacroROC=0.755 | AvgRank=1.00
+2025-07-04 01:38:31,203 - INFO - ===== Epoch 66/200 =====
+2025-07-04 01:39:11,860 - INFO - resnet34 TrainLoss=0.255 | ValLoss=2.356 | MacroF1=0.322 | MacroAP=0.512 | MacroROC=0.735 | AvgRank=1.00
+2025-07-04 01:39:32,997 - INFO - densenet121 TrainLoss=0.180 | ValLoss=1.767 | MacroF1=0.506 | MacroAP=0.521 | MacroROC=0.753 | AvgRank=1.00
+2025-07-04 01:40:01,558 - INFO - efficientnet3d TrainLoss=0.345 | ValLoss=2.152 | MacroF1=0.255 | MacroAP=0.420 | MacroROC=0.729 | AvgRank=1.00
+2025-07-04 01:40:01,564 - INFO - ===== Epoch 67/200 =====
+2025-07-04 01:40:45,295 - INFO - resnet34 TrainLoss=0.224 | ValLoss=2.185 | MacroF1=0.293 | MacroAP=0.545 | MacroROC=0.739 | AvgRank=1.00
+2025-07-04 01:41:06,794 - INFO - densenet121 TrainLoss=0.211 | ValLoss=1.995 | MacroF1=0.466 | MacroAP=0.494 | MacroROC=0.764 | AvgRank=1.00
+2025-07-04 01:41:36,166 - INFO - efficientnet3d TrainLoss=0.286 | ValLoss=2.057 | MacroF1=0.293 | MacroAP=0.415 | MacroROC=0.724 | AvgRank=1.00
+2025-07-04 01:41:36,172 - INFO - ===== Epoch 68/200 =====
+2025-07-04 01:42:15,144 - INFO - resnet34 TrainLoss=0.209 | ValLoss=2.409 | MacroF1=0.332 | MacroAP=0.548 | MacroROC=0.748 | AvgRank=1.00
+2025-07-04 01:42:36,574 - INFO - densenet121 TrainLoss=0.186 | ValLoss=1.766 | MacroF1=0.501 | MacroAP=0.579 | MacroROC=0.771 | AvgRank=1.00
+2025-07-04 01:43:06,765 - INFO - efficientnet3d TrainLoss=0.339 | ValLoss=2.072 | MacroF1=0.301 | MacroAP=0.422 | MacroROC=0.716 | AvgRank=1.00
+2025-07-04 01:43:06,771 - INFO - ===== Epoch 69/200 =====
+2025-07-04 01:43:47,670 - INFO - resnet34 TrainLoss=0.249 | ValLoss=2.871 | MacroF1=0.406 | MacroAP=0.504 | MacroROC=0.732 | AvgRank=1.00
+2025-07-04 01:44:08,806 - INFO - densenet121 TrainLoss=0.192 | ValLoss=1.861 | MacroF1=0.493 | MacroAP=0.561 | MacroROC=0.760 | AvgRank=1.00
+2025-07-04 01:44:38,888 - INFO - efficientnet3d TrainLoss=0.272 | ValLoss=2.177 | MacroF1=0.303 | MacroAP=0.432 | MacroROC=0.720 | AvgRank=1.00
+2025-07-04 01:44:38,893 - INFO - ===== Epoch 70/200 =====
+2025-07-04 01:45:20,432 - INFO - resnet34 TrainLoss=0.291 | ValLoss=2.944 | MacroF1=0.348 | MacroAP=0.493 | MacroROC=0.702 | AvgRank=1.00
+2025-07-04 01:45:44,145 - INFO - densenet121 TrainLoss=0.192 | ValLoss=1.741 | MacroF1=0.530 | MacroAP=0.601 | MacroROC=0.774 | AvgRank=1.00
+2025-07-04 01:46:13,510 - INFO - efficientnet3d TrainLoss=0.324 | ValLoss=1.843 | MacroF1=0.361 | MacroAP=0.465 | MacroROC=0.729 | AvgRank=1.00
+2025-07-04 01:46:13,516 - INFO - ===== Epoch 71/200 =====
+2025-07-04 01:46:53,421 - INFO - resnet34 TrainLoss=0.211 | ValLoss=2.699 | MacroF1=0.382 | MacroAP=0.511 | MacroROC=0.719 | AvgRank=1.00
+2025-07-04 01:47:15,758 - INFO - densenet121 TrainLoss=0.200 | ValLoss=1.765 | MacroF1=0.456 | MacroAP=0.589 | MacroROC=0.761 | AvgRank=1.00
+2025-07-04 01:47:46,466 - INFO - efficientnet3d TrainLoss=0.348 | ValLoss=2.231 | MacroF1=0.325 | MacroAP=0.577 | MacroROC=0.749 | AvgRank=1.00
+2025-07-04 01:47:46,472 - INFO - ===== Epoch 72/200 =====
+2025-07-04 01:48:25,483 - INFO - resnet34 TrainLoss=0.199 | ValLoss=2.426 | MacroF1=0.309 | MacroAP=0.539 | MacroROC=0.746 | AvgRank=1.00
+2025-07-04 01:48:47,220 - INFO - densenet121 TrainLoss=0.291 | ValLoss=1.784 | MacroF1=0.479 | MacroAP=0.504 | MacroROC=0.751 | AvgRank=1.00
+2025-07-04 01:49:17,637 - INFO - efficientnet3d TrainLoss=0.313 | ValLoss=1.873 | MacroF1=0.354 | MacroAP=0.484 | MacroROC=0.756 | AvgRank=1.00
+2025-07-04 01:49:17,641 - INFO - ===== Epoch 73/200 =====
+2025-07-04 01:49:58,568 - INFO - resnet34 TrainLoss=0.281 | ValLoss=2.170 | MacroF1=0.346 | MacroAP=0.555 | MacroROC=0.714 | AvgRank=1.00
+2025-07-04 01:50:21,655 - INFO - densenet121 TrainLoss=0.190 | ValLoss=1.727 | MacroF1=0.509 | MacroAP=0.646 | MacroROC=0.785 | AvgRank=1.00
+2025-07-04 01:50:50,364 - INFO - efficientnet3d TrainLoss=0.246 | ValLoss=1.772 | MacroF1=0.370 | MacroAP=0.500 | MacroROC=0.766 | AvgRank=1.00
+2025-07-04 01:50:50,371 - INFO - ===== Epoch 74/200 =====
+2025-07-04 01:51:31,032 - INFO - resnet34 TrainLoss=0.216 | ValLoss=2.298 | MacroF1=0.350 | MacroAP=0.573 | MacroROC=0.719 | AvgRank=1.00
+2025-07-04 01:51:53,323 - INFO - densenet121 TrainLoss=0.179 | ValLoss=1.699 | MacroF1=0.505 | MacroAP=0.657 | MacroROC=0.796 | AvgRank=1.00
+2025-07-04 01:52:22,391 - INFO - efficientnet3d TrainLoss=0.286 | ValLoss=2.071 | MacroF1=0.335 | MacroAP=0.529 | MacroROC=0.753 | AvgRank=1.00
+2025-07-04 01:52:22,397 - INFO - ===== Epoch 75/200 =====
+2025-07-04 01:53:03,303 - INFO - resnet34 TrainLoss=0.200 | ValLoss=2.147 | MacroF1=0.374 | MacroAP=0.570 | MacroROC=0.727 | AvgRank=1.00
+2025-07-04 01:53:25,197 - INFO - densenet121 TrainLoss=0.167 | ValLoss=1.756 | MacroF1=0.505 | MacroAP=0.635 | MacroROC=0.793 | AvgRank=1.00
+2025-07-04 01:53:55,254 - INFO - efficientnet3d TrainLoss=0.275 | ValLoss=2.064 | MacroF1=0.349 | MacroAP=0.551 | MacroROC=0.767 | AvgRank=1.00
+2025-07-04 01:53:55,260 - INFO - ===== Epoch 76/200 =====
+2025-07-04 01:54:36,072 - INFO - resnet34 TrainLoss=0.220 | ValLoss=2.180 | MacroF1=0.374 | MacroAP=0.583 | MacroROC=0.722 | AvgRank=1.00
+2025-07-04 01:54:59,835 - INFO - densenet121 TrainLoss=0.177 | ValLoss=1.743 | MacroF1=0.540 | MacroAP=0.560 | MacroROC=0.783 | AvgRank=1.00
+2025-07-04 01:55:29,159 - INFO - efficientnet3d TrainLoss=0.296 | ValLoss=2.221 | MacroF1=0.365 | MacroAP=0.562 | MacroROC=0.768 | AvgRank=1.00
+2025-07-04 01:55:29,163 - INFO - ===== Epoch 77/200 =====
+2025-07-04 01:56:09,561 - INFO - resnet34 TrainLoss=0.225 | ValLoss=2.365 | MacroF1=0.418 | MacroAP=0.591 | MacroROC=0.716 | AvgRank=1.00
+2025-07-04 01:56:32,474 - INFO - densenet121 TrainLoss=0.156 | ValLoss=1.797 | MacroF1=0.533 | MacroAP=0.528 | MacroROC=0.768 | AvgRank=1.00
+2025-07-04 01:56:59,715 - INFO - efficientnet3d TrainLoss=0.266 | ValLoss=2.245 | MacroF1=0.361 | MacroAP=0.559 | MacroROC=0.762 | AvgRank=1.00
+2025-07-04 01:56:59,722 - INFO - ===== Epoch 78/200 =====
+2025-07-04 01:57:42,334 - INFO - resnet34 TrainLoss=0.205 | ValLoss=2.358 | MacroF1=0.361 | MacroAP=0.562 | MacroROC=0.727 | AvgRank=1.00
+2025-07-04 01:58:04,696 - INFO - densenet121 TrainLoss=0.167 | ValLoss=1.825 | MacroF1=0.560 | MacroAP=0.600 | MacroROC=0.791 | AvgRank=1.00
+2025-07-04 01:58:35,493 - INFO - efficientnet3d TrainLoss=0.299 | ValLoss=2.280 | MacroF1=0.353 | MacroAP=0.539 | MacroROC=0.759 | AvgRank=1.00
+2025-07-04 01:58:35,499 - INFO - ===== Epoch 79/200 =====
+2025-07-04 01:59:18,412 - INFO - resnet34 TrainLoss=0.218 | ValLoss=2.343 | MacroF1=0.339 | MacroAP=0.554 | MacroROC=0.715 | AvgRank=1.00
+2025-07-04 01:59:43,196 - INFO - densenet121 TrainLoss=0.249 | ValLoss=1.740 | MacroF1=0.516 | MacroAP=0.600 | MacroROC=0.769 | AvgRank=1.00
+2025-07-04 02:00:12,914 - INFO - efficientnet3d TrainLoss=0.251 | ValLoss=2.268 | MacroF1=0.352 | MacroAP=0.580 | MacroROC=0.763 | AvgRank=1.00
+2025-07-04 02:00:12,920 - INFO - ===== Epoch 80/200 =====
+2025-07-04 02:00:52,956 - INFO - resnet34 TrainLoss=0.292 | ValLoss=2.255 | MacroF1=0.345 | MacroAP=0.549 | MacroROC=0.721 | AvgRank=1.00
+2025-07-04 02:01:15,113 - INFO - densenet121 TrainLoss=0.156 | ValLoss=1.724 | MacroF1=0.548 | MacroAP=0.637 | MacroROC=0.783 | AvgRank=1.00
+2025-07-04 02:01:43,930 - INFO - efficientnet3d TrainLoss=0.316 | ValLoss=2.205 | MacroF1=0.357 | MacroAP=0.545 | MacroROC=0.758 | AvgRank=1.00
+2025-07-04 02:01:43,936 - INFO - ===== Epoch 81/200 =====
+2025-07-04 02:02:24,612 - INFO - resnet34 TrainLoss=0.222 | ValLoss=2.277 | MacroF1=0.405 | MacroAP=0.565 | MacroROC=0.734 | AvgRank=1.00
+2025-07-04 02:02:46,035 - INFO - densenet121 TrainLoss=0.193 | ValLoss=1.756 | MacroF1=0.577 | MacroAP=0.585 | MacroROC=0.781 | AvgRank=1.00
+2025-07-04 02:03:16,273 - INFO - efficientnet3d TrainLoss=0.266 | ValLoss=2.142 | MacroF1=0.365 | MacroAP=0.557 | MacroROC=0.767 | AvgRank=1.00
+2025-07-04 02:03:16,280 - INFO - ===== Epoch 82/200 =====
+2025-07-04 02:03:57,238 - INFO - resnet34 TrainLoss=0.207 | ValLoss=2.213 | MacroF1=0.382 | MacroAP=0.578 | MacroROC=0.739 | AvgRank=1.00
+2025-07-04 02:04:19,465 - INFO - densenet121 TrainLoss=0.271 | ValLoss=1.739 | MacroF1=0.528 | MacroAP=0.632 | MacroROC=0.775 | AvgRank=1.00
+2025-07-04 02:04:48,061 - INFO - efficientnet3d TrainLoss=0.286 | ValLoss=2.114 | MacroF1=0.376 | MacroAP=0.577 | MacroROC=0.768 | AvgRank=1.00
+2025-07-04 02:04:48,066 - INFO - ===== Epoch 83/200 =====
+2025-07-04 02:05:29,333 - INFO - resnet34 TrainLoss=0.198 | ValLoss=2.343 | MacroF1=0.405 | MacroAP=0.606 | MacroROC=0.739 | AvgRank=1.00
+2025-07-04 02:05:52,037 - INFO - densenet121 TrainLoss=0.157 | ValLoss=1.712 | MacroF1=0.549 | MacroAP=0.633 | MacroROC=0.785 | AvgRank=1.00
+2025-07-04 02:06:20,164 - INFO - efficientnet3d TrainLoss=0.246 | ValLoss=2.081 | MacroF1=0.340 | MacroAP=0.562 | MacroROC=0.767 | AvgRank=1.00
+2025-07-04 02:06:20,169 - INFO - ===== Epoch 84/200 =====
+2025-07-04 02:06:59,646 - INFO - resnet34 TrainLoss=0.259 | ValLoss=2.206 | MacroF1=0.363 | MacroAP=0.563 | MacroROC=0.729 | AvgRank=1.00
+2025-07-04 02:07:20,550 - INFO - densenet121 TrainLoss=0.203 | ValLoss=1.764 | MacroF1=0.542 | MacroAP=0.636 | MacroROC=0.785 | AvgRank=1.00
+2025-07-04 02:07:48,704 - INFO - efficientnet3d TrainLoss=0.284 | ValLoss=2.098 | MacroF1=0.351 | MacroAP=0.581 | MacroROC=0.765 | AvgRank=1.00
+2025-07-04 02:07:48,710 - INFO - ===== Epoch 85/200 =====
+2025-07-04 02:08:31,342 - INFO - resnet34 TrainLoss=0.194 | ValLoss=2.272 | MacroF1=0.431 | MacroAP=0.608 | MacroROC=0.731 | AvgRank=1.00
+2025-07-04 02:08:53,548 - INFO - densenet121 TrainLoss=0.163 | ValLoss=1.763 | MacroF1=0.540 | MacroAP=0.613 | MacroROC=0.781 | AvgRank=1.00
+2025-07-04 02:09:21,919 - INFO - efficientnet3d TrainLoss=0.271 | ValLoss=2.144 | MacroF1=0.370 | MacroAP=0.575 | MacroROC=0.767 | AvgRank=1.00
+2025-07-04 02:09:21,924 - INFO - ===== Epoch 86/200 =====
+2025-07-04 02:10:02,598 - INFO - resnet34 TrainLoss=0.241 | ValLoss=2.167 | MacroF1=0.378 | MacroAP=0.563 | MacroROC=0.727 | AvgRank=1.00
+2025-07-04 02:10:22,866 - INFO - densenet121 TrainLoss=0.191 | ValLoss=1.740 | MacroF1=0.524 | MacroAP=0.614 | MacroROC=0.778 | AvgRank=1.00
+2025-07-04 02:10:51,348 - INFO - efficientnet3d TrainLoss=0.253 | ValLoss=2.149 | MacroF1=0.343 | MacroAP=0.573 | MacroROC=0.768 | AvgRank=1.00
+2025-07-04 02:10:51,354 - INFO - ===== Epoch 87/200 =====
+2025-07-04 02:11:31,853 - INFO - resnet34 TrainLoss=0.244 | ValLoss=2.268 | MacroF1=0.394 | MacroAP=0.566 | MacroROC=0.732 | AvgRank=1.00
+2025-07-04 02:11:55,147 - INFO - densenet121 TrainLoss=0.154 | ValLoss=1.748 | MacroF1=0.540 | MacroAP=0.610 | MacroROC=0.779 | AvgRank=1.00
+2025-07-04 02:12:24,471 - INFO - efficientnet3d TrainLoss=0.225 | ValLoss=2.158 | MacroF1=0.345 | MacroAP=0.574 | MacroROC=0.768 | AvgRank=1.00
+2025-07-04 02:12:24,478 - INFO - ===== Epoch 88/200 =====
+2025-07-04 02:13:05,025 - INFO - resnet34 TrainLoss=0.255 | ValLoss=2.361 | MacroF1=0.408 | MacroAP=0.571 | MacroROC=0.727 | AvgRank=1.00
+2025-07-04 02:13:27,808 - INFO - densenet121 TrainLoss=0.147 | ValLoss=1.766 | MacroF1=0.524 | MacroAP=0.610 | MacroROC=0.772 | AvgRank=1.00
+2025-07-04 02:13:57,084 - INFO - efficientnet3d TrainLoss=0.281 | ValLoss=2.127 | MacroF1=0.345 | MacroAP=0.575 | MacroROC=0.769 | AvgRank=1.00
+2025-07-04 02:13:57,090 - INFO - ===== Epoch 89/200 =====
+2025-07-04 02:14:36,330 - INFO - resnet34 TrainLoss=0.208 | ValLoss=2.318 | MacroF1=0.402 | MacroAP=0.561 | MacroROC=0.724 | AvgRank=1.00
+2025-07-04 02:14:57,547 - INFO - densenet121 TrainLoss=0.256 | ValLoss=1.793 | MacroF1=0.533 | MacroAP=0.613 | MacroROC=0.776 | AvgRank=1.00
+2025-07-04 02:15:25,881 - INFO - efficientnet3d TrainLoss=0.283 | ValLoss=2.139 | MacroF1=0.343 | MacroAP=0.573 | MacroROC=0.767 | AvgRank=1.00
+2025-07-04 02:15:25,887 - INFO - ===== Epoch 90/200 =====
+2025-07-04 02:16:07,491 - INFO - resnet34 TrainLoss=0.217 | ValLoss=2.174 | MacroF1=0.395 | MacroAP=0.596 | MacroROC=0.728 | AvgRank=1.00
+2025-07-04 02:16:28,684 - INFO - densenet121 TrainLoss=0.143 | ValLoss=1.773 | MacroF1=0.540 | MacroAP=0.615 | MacroROC=0.779 | AvgRank=1.00
+2025-07-04 02:16:58,836 - INFO - efficientnet3d TrainLoss=0.264 | ValLoss=2.178 | MacroF1=0.343 | MacroAP=0.553 | MacroROC=0.767 | AvgRank=1.00
+2025-07-04 02:16:58,842 - INFO - ===== Epoch 91/200 =====
+2025-07-04 02:17:38,604 - INFO - resnet34 TrainLoss=0.257 | ValLoss=2.618 | MacroF1=0.343 | MacroAP=0.442 | MacroROC=0.667 | AvgRank=1.00
+2025-07-04 02:18:02,043 - INFO - densenet121 TrainLoss=0.245 | ValLoss=1.856 | MacroF1=0.420 | MacroAP=0.655 | MacroROC=0.795 | AvgRank=1.00
+2025-07-04 02:18:30,867 - INFO - efficientnet3d TrainLoss=0.366 | ValLoss=2.185 | MacroF1=0.197 | MacroAP=0.350 | MacroROC=0.628 | AvgRank=1.00
+2025-07-04 02:18:30,872 - INFO - ===== Epoch 92/200 =====
+2025-07-04 02:19:10,749 - INFO - resnet34 TrainLoss=0.359 | ValLoss=3.276 | MacroF1=0.287 | MacroAP=0.463 | MacroROC=0.692 | AvgRank=1.00
+2025-07-04 02:19:32,837 - INFO - densenet121 TrainLoss=0.280 | ValLoss=1.987 | MacroF1=0.413 | MacroAP=0.525 | MacroROC=0.753 | AvgRank=1.00
+2025-07-04 02:20:02,537 - INFO - efficientnet3d TrainLoss=0.443 | ValLoss=2.786 | MacroF1=0.289 | MacroAP=0.460 | MacroROC=0.709 | AvgRank=1.00
+2025-07-04 02:20:02,543 - INFO - ===== Epoch 93/200 =====
+2025-07-04 02:20:42,040 - INFO - resnet34 TrainLoss=0.299 | ValLoss=2.879 | MacroF1=0.224 | MacroAP=0.370 | MacroROC=0.657 | AvgRank=1.00
+2025-07-04 02:21:04,578 - INFO - densenet121 TrainLoss=0.293 | ValLoss=1.968 | MacroF1=0.379 | MacroAP=0.420 | MacroROC=0.695 | AvgRank=1.00
+2025-07-04 02:21:36,199 - INFO - efficientnet3d TrainLoss=0.389 | ValLoss=1.798 | MacroF1=0.179 | MacroAP=0.490 | MacroROC=0.739 | AvgRank=1.00
+2025-07-04 02:21:36,205 - INFO - ===== Epoch 94/200 =====
+2025-07-04 02:22:18,831 - INFO - resnet34 TrainLoss=0.336 | ValLoss=2.115 | MacroF1=0.288 | MacroAP=0.516 | MacroROC=0.718 | AvgRank=1.00
+2025-07-04 02:22:42,405 - INFO - densenet121 TrainLoss=0.378 | ValLoss=1.801 | MacroF1=0.410 | MacroAP=0.571 | MacroROC=0.769 | AvgRank=1.00
+2025-07-04 02:23:09,755 - INFO - efficientnet3d TrainLoss=0.461 | ValLoss=1.945 | MacroF1=0.409 | MacroAP=0.569 | MacroROC=0.767 | AvgRank=1.00
+2025-07-04 02:23:09,761 - INFO - ===== Epoch 95/200 =====
+2025-07-04 02:23:50,927 - INFO - resnet34 TrainLoss=0.296 | ValLoss=2.289 | MacroF1=0.349 | MacroAP=0.560 | MacroROC=0.744 | AvgRank=1.00
+2025-07-04 02:24:11,898 - INFO - densenet121 TrainLoss=0.238 | ValLoss=2.316 | MacroF1=0.381 | MacroAP=0.506 | MacroROC=0.715 | AvgRank=1.00
+2025-07-04 02:24:40,665 - INFO - efficientnet3d TrainLoss=0.501 | ValLoss=2.225 | MacroF1=0.326 | MacroAP=0.396 | MacroROC=0.718 | AvgRank=1.00
+2025-07-04 02:24:40,672 - INFO - ===== Epoch 96/200 =====
+2025-07-04 02:25:20,807 - INFO - resnet34 TrainLoss=0.303 | ValLoss=2.953 | MacroF1=0.242 | MacroAP=0.470 | MacroROC=0.725 | AvgRank=1.00
+2025-07-04 02:25:42,365 - INFO - densenet121 TrainLoss=0.263 | ValLoss=1.880 | MacroF1=0.408 | MacroAP=0.537 | MacroROC=0.745 | AvgRank=1.00
+2025-07-04 02:26:09,115 - INFO - efficientnet3d TrainLoss=0.419 | ValLoss=1.860 | MacroF1=0.413 | MacroAP=0.615 | MacroROC=0.771 | AvgRank=1.00
+2025-07-04 02:26:09,121 - INFO - ===== Epoch 97/200 =====
+2025-07-04 02:26:48,332 - INFO - resnet34 TrainLoss=0.296 | ValLoss=2.725 | MacroF1=0.290 | MacroAP=0.418 | MacroROC=0.710 | AvgRank=1.00
+2025-07-04 02:27:10,779 - INFO - densenet121 TrainLoss=0.220 | ValLoss=2.402 | MacroF1=0.308 | MacroAP=0.482 | MacroROC=0.762 | AvgRank=1.00
+2025-07-04 02:27:41,207 - INFO - efficientnet3d TrainLoss=0.501 | ValLoss=1.908 | MacroF1=0.346 | MacroAP=0.430 | MacroROC=0.724 | AvgRank=1.00
+2025-07-04 02:27:41,213 - INFO - ===== Epoch 98/200 =====
+2025-07-04 02:28:21,434 - INFO - resnet34 TrainLoss=0.217 | ValLoss=2.455 | MacroF1=0.295 | MacroAP=0.517 | MacroROC=0.734 | AvgRank=1.00
+2025-07-04 02:28:43,291 - INFO - densenet121 TrainLoss=0.274 | ValLoss=1.817 | MacroF1=0.400 | MacroAP=0.506 | MacroROC=0.752 | AvgRank=1.00
+2025-07-04 02:29:13,813 - INFO - efficientnet3d TrainLoss=0.447 | ValLoss=1.564 | MacroF1=0.309 | MacroAP=0.492 | MacroROC=0.746 | AvgRank=1.00
+2025-07-04 02:29:13,819 - INFO - ===== Epoch 99/200 =====
+2025-07-04 02:29:53,514 - INFO - resnet34 TrainLoss=0.254 | ValLoss=1.999 | MacroF1=0.345 | MacroAP=0.502 | MacroROC=0.722 | AvgRank=1.00
+2025-07-04 02:30:17,498 - INFO - densenet121 TrainLoss=0.224 | ValLoss=1.909 | MacroF1=0.393 | MacroAP=0.561 | MacroROC=0.764 | AvgRank=1.00
+2025-07-04 02:30:47,168 - INFO - efficientnet3d TrainLoss=0.465 | ValLoss=2.286 | MacroF1=0.227 | MacroAP=0.381 | MacroROC=0.661 | AvgRank=1.00
+2025-07-04 02:30:47,174 - INFO - ===== Epoch 100/200 =====
+2025-07-04 02:31:25,650 - INFO - resnet34 TrainLoss=0.231 | ValLoss=2.988 | MacroF1=0.318 | MacroAP=0.506 | MacroROC=0.765 | AvgRank=1.00
+2025-07-04 02:31:46,642 - INFO - densenet121 TrainLoss=0.259 | ValLoss=1.938 | MacroF1=0.461 | MacroAP=0.567 | MacroROC=0.777 | AvgRank=1.00
+2025-07-04 02:32:13,486 - INFO - efficientnet3d TrainLoss=0.440 | ValLoss=2.009 | MacroF1=0.359 | MacroAP=0.500 | MacroROC=0.759 | AvgRank=1.00
+2025-07-04 02:32:13,494 - INFO - ===== Epoch 101/200 =====
+2025-07-04 02:32:53,285 - INFO - resnet34 TrainLoss=0.268 | ValLoss=2.155 | MacroF1=0.297 | MacroAP=0.458 | MacroROC=0.732 | AvgRank=1.00
+2025-07-04 02:33:17,457 - INFO - densenet121 TrainLoss=0.265 | ValLoss=2.064 | MacroF1=0.331 | MacroAP=0.447 | MacroROC=0.761 | AvgRank=1.00
+2025-07-04 02:33:46,773 - INFO - efficientnet3d TrainLoss=0.379 | ValLoss=2.310 | MacroF1=0.377 | MacroAP=0.470 | MacroROC=0.745 | AvgRank=1.00
+2025-07-04 02:33:46,780 - INFO - ===== Epoch 102/200 =====
+2025-07-04 02:34:27,456 - INFO - resnet34 TrainLoss=0.313 | ValLoss=2.455 | MacroF1=0.338 | MacroAP=0.536 | MacroROC=0.715 | AvgRank=1.00
+2025-07-04 02:34:50,470 - INFO - densenet121 TrainLoss=0.298 | ValLoss=1.945 | MacroF1=0.446 | MacroAP=0.556 | MacroROC=0.772 | AvgRank=1.00
+2025-07-04 02:35:18,898 - INFO - efficientnet3d TrainLoss=0.350 | ValLoss=2.091 | MacroF1=0.326 | MacroAP=0.468 | MacroROC=0.696 | AvgRank=1.00
+2025-07-04 02:35:18,904 - INFO - ===== Epoch 103/200 =====
+2025-07-04 02:35:58,830 - INFO - resnet34 TrainLoss=0.298 | ValLoss=2.243 | MacroF1=0.383 | MacroAP=0.572 | MacroROC=0.730 | AvgRank=1.00
+2025-07-04 02:36:21,446 - INFO - densenet121 TrainLoss=0.214 | ValLoss=1.849 | MacroF1=0.504 | MacroAP=0.491 | MacroROC=0.764 | AvgRank=1.00
+2025-07-04 02:36:48,430 - INFO - efficientnet3d TrainLoss=0.315 | ValLoss=2.137 | MacroF1=0.380 | MacroAP=0.440 | MacroROC=0.715 | AvgRank=1.00
+2025-07-04 02:36:48,436 - INFO - ===== Epoch 104/200 =====
+2025-07-04 02:37:29,313 - INFO - resnet34 TrainLoss=0.238 | ValLoss=2.339 | MacroF1=0.386 | MacroAP=0.522 | MacroROC=0.746 | AvgRank=1.00
+2025-07-04 02:37:50,427 - INFO - densenet121 TrainLoss=0.238 | ValLoss=1.741 | MacroF1=0.389 | MacroAP=0.562 | MacroROC=0.789 | AvgRank=1.00
+2025-07-04 02:38:19,689 - INFO - efficientnet3d TrainLoss=0.331 | ValLoss=1.802 | MacroF1=0.365 | MacroAP=0.506 | MacroROC=0.766 | AvgRank=1.00
+2025-07-04 02:38:19,697 - INFO - ===== Epoch 105/200 =====
+2025-07-04 02:39:00,275 - INFO - resnet34 TrainLoss=0.275 | ValLoss=2.241 | MacroF1=0.379 | MacroAP=0.573 | MacroROC=0.768 | AvgRank=1.00
+2025-07-04 02:39:22,516 - INFO - densenet121 TrainLoss=0.196 | ValLoss=1.907 | MacroF1=0.351 | MacroAP=0.589 | MacroROC=0.819 | AvgRank=1.00
+2025-07-04 02:39:53,448 - INFO - efficientnet3d TrainLoss=0.259 | ValLoss=1.930 | MacroF1=0.325 | MacroAP=0.537 | MacroROC=0.760 | AvgRank=1.00
+2025-07-04 02:39:53,454 - INFO - ===== Epoch 106/200 =====
+2025-07-04 02:40:32,749 - INFO - resnet34 TrainLoss=0.281 | ValLoss=2.045 | MacroF1=0.340 | MacroAP=0.512 | MacroROC=0.722 | AvgRank=1.00
+2025-07-04 02:40:54,399 - INFO - densenet121 TrainLoss=0.206 | ValLoss=1.902 | MacroF1=0.522 | MacroAP=0.532 | MacroROC=0.769 | AvgRank=1.00
+2025-07-04 02:41:26,371 - INFO - efficientnet3d TrainLoss=0.292 | ValLoss=2.080 | MacroF1=0.370 | MacroAP=0.528 | MacroROC=0.755 | AvgRank=1.00
+2025-07-04 02:41:26,376 - INFO - ===== Epoch 107/200 =====
+2025-07-04 02:42:07,179 - INFO - resnet34 TrainLoss=0.250 | ValLoss=2.169 | MacroF1=0.291 | MacroAP=0.568 | MacroROC=0.740 | AvgRank=1.00
+2025-07-04 02:42:28,356 - INFO - densenet121 TrainLoss=0.276 | ValLoss=1.757 | MacroF1=0.557 | MacroAP=0.573 | MacroROC=0.786 | AvgRank=1.00
+2025-07-04 02:42:58,702 - INFO - efficientnet3d TrainLoss=0.323 | ValLoss=1.666 | MacroF1=0.322 | MacroAP=0.434 | MacroROC=0.730 | AvgRank=1.00
+2025-07-04 02:42:58,709 - INFO - ===== Epoch 108/200 =====
+2025-07-04 02:43:40,435 - INFO - resnet34 TrainLoss=0.236 | ValLoss=2.314 | MacroF1=0.437 | MacroAP=0.521 | MacroROC=0.717 | AvgRank=1.00
+2025-07-04 02:44:03,180 - INFO - densenet121 TrainLoss=0.245 | ValLoss=1.854 | MacroF1=0.544 | MacroAP=0.532 | MacroROC=0.749 | AvgRank=1.00
+2025-07-04 02:44:32,476 - INFO - efficientnet3d TrainLoss=0.380 | ValLoss=1.792 | MacroF1=0.313 | MacroAP=0.427 | MacroROC=0.719 | AvgRank=1.00
+2025-07-04 02:44:32,482 - INFO - ===== Epoch 109/200 =====
+2025-07-04 02:45:12,473 - INFO - resnet34 TrainLoss=0.205 | ValLoss=2.177 | MacroF1=0.463 | MacroAP=0.577 | MacroROC=0.722 | AvgRank=1.00
+2025-07-04 02:45:34,001 - INFO - densenet121 TrainLoss=0.203 | ValLoss=1.826 | MacroF1=0.511 | MacroAP=0.517 | MacroROC=0.787 | AvgRank=1.00
+2025-07-04 02:46:03,658 - INFO - efficientnet3d TrainLoss=0.301 | ValLoss=2.123 | MacroF1=0.319 | MacroAP=0.469 | MacroROC=0.699 | AvgRank=1.00
+2025-07-04 02:46:03,664 - INFO - ===== Epoch 110/200 =====
+2025-07-04 02:46:41,763 - INFO - resnet34 TrainLoss=0.246 | ValLoss=2.544 | MacroF1=0.354 | MacroAP=0.496 | MacroROC=0.688 | AvgRank=1.00
+2025-07-04 02:47:03,394 - INFO - densenet121 TrainLoss=0.212 | ValLoss=1.768 | MacroF1=0.474 | MacroAP=0.550 | MacroROC=0.778 | AvgRank=1.00
+2025-07-04 02:47:32,384 - INFO - efficientnet3d TrainLoss=0.294 | ValLoss=1.930 | MacroF1=0.309 | MacroAP=0.546 | MacroROC=0.726 | AvgRank=1.00
+2025-07-04 02:47:32,390 - INFO - ===== Epoch 111/200 =====
+2025-07-04 02:48:12,110 - INFO - resnet34 TrainLoss=0.289 | ValLoss=2.070 | MacroF1=0.378 | MacroAP=0.497 | MacroROC=0.733 | AvgRank=1.00
+2025-07-04 02:48:32,434 - INFO - densenet121 TrainLoss=0.183 | ValLoss=1.843 | MacroF1=0.426 | MacroAP=0.530 | MacroROC=0.779 | AvgRank=1.00
+2025-07-04 02:49:01,380 - INFO - efficientnet3d TrainLoss=0.271 | ValLoss=1.828 | MacroF1=0.401 | MacroAP=0.507 | MacroROC=0.725 | AvgRank=1.00
+2025-07-04 02:49:01,386 - INFO - ===== Epoch 112/200 =====
+2025-07-04 02:49:44,388 - INFO - resnet34 TrainLoss=0.273 | ValLoss=1.916 | MacroF1=0.425 | MacroAP=0.551 | MacroROC=0.748 | AvgRank=1.00
+2025-07-04 02:50:08,828 - INFO - densenet121 TrainLoss=0.172 | ValLoss=2.036 | MacroF1=0.422 | MacroAP=0.520 | MacroROC=0.763 | AvgRank=1.00
+2025-07-04 02:50:38,427 - INFO - efficientnet3d TrainLoss=0.235 | ValLoss=1.860 | MacroF1=0.362 | MacroAP=0.548 | MacroROC=0.710 | AvgRank=1.00
+2025-07-04 02:50:38,433 - INFO - ===== Epoch 113/200 =====
+2025-07-04 02:51:19,108 - INFO - resnet34 TrainLoss=0.286 | ValLoss=2.035 | MacroF1=0.391 | MacroAP=0.531 | MacroROC=0.733 | AvgRank=1.00
+2025-07-04 02:51:41,261 - INFO - densenet121 TrainLoss=0.195 | ValLoss=1.956 | MacroF1=0.424 | MacroAP=0.471 | MacroROC=0.720 | AvgRank=1.00
+2025-07-04 02:52:10,778 - INFO - efficientnet3d TrainLoss=0.267 | ValLoss=1.690 | MacroF1=0.356 | MacroAP=0.414 | MacroROC=0.646 | AvgRank=1.00
+2025-07-04 02:52:10,784 - INFO - ===== Epoch 114/200 =====
+2025-07-04 02:52:49,149 - INFO - resnet34 TrainLoss=0.226 | ValLoss=2.039 | MacroF1=0.432 | MacroAP=0.588 | MacroROC=0.737 | AvgRank=1.00
+2025-07-04 02:53:12,215 - INFO - densenet121 TrainLoss=0.191 | ValLoss=1.935 | MacroF1=0.370 | MacroAP=0.523 | MacroROC=0.696 | AvgRank=1.00
+2025-07-04 02:53:42,094 - INFO - efficientnet3d TrainLoss=0.306 | ValLoss=1.781 | MacroF1=0.351 | MacroAP=0.443 | MacroROC=0.680 | AvgRank=1.00
+2025-07-04 02:53:42,100 - INFO - ===== Epoch 115/200 =====
+2025-07-04 02:54:24,301 - INFO - resnet34 TrainLoss=0.259 | ValLoss=1.878 | MacroF1=0.442 | MacroAP=0.540 | MacroROC=0.735 | AvgRank=1.00
+2025-07-04 02:54:47,372 - INFO - densenet121 TrainLoss=0.246 | ValLoss=1.756 | MacroF1=0.549 | MacroAP=0.589 | MacroROC=0.760 | AvgRank=1.00
+2025-07-04 02:55:16,980 - INFO - efficientnet3d TrainLoss=0.255 | ValLoss=1.654 | MacroF1=0.420 | MacroAP=0.540 | MacroROC=0.736 | AvgRank=1.00
+2025-07-04 02:55:16,986 - INFO - ===== Epoch 116/200 =====
+2025-07-04 02:55:57,806 - INFO - resnet34 TrainLoss=0.279 | ValLoss=2.279 | MacroF1=0.384 | MacroAP=0.544 | MacroROC=0.709 | AvgRank=1.00
+2025-07-04 02:56:21,800 - INFO - densenet121 TrainLoss=0.208 | ValLoss=1.842 | MacroF1=0.568 | MacroAP=0.487 | MacroROC=0.751 | AvgRank=1.00
+2025-07-04 02:56:51,354 - INFO - efficientnet3d TrainLoss=0.295 | ValLoss=2.003 | MacroF1=0.422 | MacroAP=0.505 | MacroROC=0.726 | AvgRank=1.00
+2025-07-04 02:56:51,360 - INFO - ===== Epoch 117/200 =====
+2025-07-04 02:57:32,646 - INFO - resnet34 TrainLoss=0.195 | ValLoss=2.179 | MacroF1=0.355 | MacroAP=0.568 | MacroROC=0.753 | AvgRank=1.00
+2025-07-04 02:57:53,955 - INFO - densenet121 TrainLoss=0.272 | ValLoss=1.930 | MacroF1=0.464 | MacroAP=0.486 | MacroROC=0.736 | AvgRank=1.00
+2025-07-04 02:58:26,222 - INFO - efficientnet3d TrainLoss=0.290 | ValLoss=1.995 | MacroF1=0.367 | MacroAP=0.450 | MacroROC=0.712 | AvgRank=1.00
+2025-07-04 02:58:26,228 - INFO - ===== Epoch 118/200 =====
+2025-07-04 02:59:06,766 - INFO - resnet34 TrainLoss=0.210 | ValLoss=2.478 | MacroF1=0.390 | MacroAP=0.474 | MacroROC=0.683 | AvgRank=1.00
+2025-07-04 02:59:29,659 - INFO - densenet121 TrainLoss=0.175 | ValLoss=1.892 | MacroF1=0.518 | MacroAP=0.596 | MacroROC=0.766 | AvgRank=1.00
+2025-07-04 02:59:59,276 - INFO - efficientnet3d TrainLoss=0.231 | ValLoss=1.802 | MacroF1=0.306 | MacroAP=0.480 | MacroROC=0.754 | AvgRank=1.00
+2025-07-04 02:59:59,282 - INFO - ===== Epoch 119/200 =====
+2025-07-04 03:00:39,501 - INFO - resnet34 TrainLoss=0.239 | ValLoss=2.171 | MacroF1=0.392 | MacroAP=0.542 | MacroROC=0.741 | AvgRank=1.00
+2025-07-04 03:01:02,550 - INFO - densenet121 TrainLoss=0.198 | ValLoss=1.810 | MacroF1=0.526 | MacroAP=0.522 | MacroROC=0.786 | AvgRank=1.00
+2025-07-04 03:01:31,877 - INFO - efficientnet3d TrainLoss=0.263 | ValLoss=1.580 | MacroF1=0.435 | MacroAP=0.594 | MacroROC=0.777 | AvgRank=1.00
+2025-07-04 03:01:31,883 - INFO - ===== Epoch 120/200 =====
+2025-07-04 03:02:10,662 - INFO - resnet34 TrainLoss=0.269 | ValLoss=2.118 | MacroF1=0.376 | MacroAP=0.581 | MacroROC=0.737 | AvgRank=1.00
+2025-07-04 03:02:32,916 - INFO - densenet121 TrainLoss=0.191 | ValLoss=1.775 | MacroF1=0.514 | MacroAP=0.542 | MacroROC=0.761 | AvgRank=1.00
+2025-07-04 03:03:01,846 - INFO - efficientnet3d TrainLoss=0.308 | ValLoss=1.768 | MacroF1=0.377 | MacroAP=0.457 | MacroROC=0.730 | AvgRank=1.00
+2025-07-04 03:03:01,852 - INFO - ===== Epoch 121/200 =====
+2025-07-04 03:03:44,404 - INFO - resnet34 TrainLoss=0.199 | ValLoss=1.883 | MacroF1=0.406 | MacroAP=0.622 | MacroROC=0.760 | AvgRank=1.00
+2025-07-04 03:04:06,549 - INFO - densenet121 TrainLoss=0.236 | ValLoss=1.838 | MacroF1=0.478 | MacroAP=0.516 | MacroROC=0.780 | AvgRank=1.00
+2025-07-04 03:04:37,179 - INFO - efficientnet3d TrainLoss=0.263 | ValLoss=1.963 | MacroF1=0.352 | MacroAP=0.397 | MacroROC=0.655 | AvgRank=1.00
+2025-07-04 03:04:37,186 - INFO - ===== Epoch 122/200 =====
+2025-07-04 03:05:19,099 - INFO - resnet34 TrainLoss=0.233 | ValLoss=2.058 | MacroF1=0.395 | MacroAP=0.567 | MacroROC=0.727 | AvgRank=1.00
+2025-07-04 03:05:41,070 - INFO - densenet121 TrainLoss=0.166 | ValLoss=1.834 | MacroF1=0.409 | MacroAP=0.545 | MacroROC=0.711 | AvgRank=1.00
+2025-07-04 03:06:08,957 - INFO - efficientnet3d TrainLoss=0.279 | ValLoss=1.773 | MacroF1=0.381 | MacroAP=0.557 | MacroROC=0.773 | AvgRank=1.00
+2025-07-04 03:06:08,961 - INFO - ===== Epoch 123/200 =====
+2025-07-04 03:06:50,400 - INFO - resnet34 TrainLoss=0.219 | ValLoss=2.097 | MacroF1=0.456 | MacroAP=0.562 | MacroROC=0.740 | AvgRank=1.00
+2025-07-04 03:07:13,634 - INFO - densenet121 TrainLoss=0.181 | ValLoss=1.669 | MacroF1=0.566 | MacroAP=0.589 | MacroROC=0.785 | AvgRank=1.00
+2025-07-04 03:07:42,436 - INFO - efficientnet3d TrainLoss=0.264 | ValLoss=2.067 | MacroF1=0.288 | MacroAP=0.557 | MacroROC=0.744 | AvgRank=1.00
+2025-07-04 03:07:42,442 - INFO - ===== Epoch 124/200 =====
+2025-07-04 03:08:23,618 - INFO - resnet34 TrainLoss=0.226 | ValLoss=1.999 | MacroF1=0.483 | MacroAP=0.575 | MacroROC=0.723 | AvgRank=1.00
+2025-07-04 03:08:46,300 - INFO - densenet121 TrainLoss=0.217 | ValLoss=1.801 | MacroF1=0.401 | MacroAP=0.551 | MacroROC=0.769 | AvgRank=1.00
+2025-07-04 03:09:17,286 - INFO - efficientnet3d TrainLoss=0.294 | ValLoss=1.916 | MacroF1=0.281 | MacroAP=0.548 | MacroROC=0.762 | AvgRank=1.00
+2025-07-04 03:09:17,293 - INFO - ===== Epoch 125/200 =====
+2025-07-04 03:09:58,745 - INFO - resnet34 TrainLoss=0.187 | ValLoss=2.143 | MacroF1=0.368 | MacroAP=0.530 | MacroROC=0.716 | AvgRank=1.00
+2025-07-04 03:10:20,142 - INFO - densenet121 TrainLoss=0.174 | ValLoss=1.782 | MacroF1=0.527 | MacroAP=0.561 | MacroROC=0.767 | AvgRank=1.00
+2025-07-04 03:10:52,041 - INFO - efficientnet3d TrainLoss=0.259 | ValLoss=1.749 | MacroF1=0.338 | MacroAP=0.518 | MacroROC=0.740 | AvgRank=1.00
+2025-07-04 03:10:52,047 - INFO - ===== Epoch 126/200 =====
+2025-07-04 03:11:33,835 - INFO - resnet34 TrainLoss=0.249 | ValLoss=1.974 | MacroF1=0.429 | MacroAP=0.557 | MacroROC=0.704 | AvgRank=1.00
+2025-07-04 03:11:56,964 - INFO - densenet121 TrainLoss=0.201 | ValLoss=1.783 | MacroF1=0.429 | MacroAP=0.628 | MacroROC=0.776 | AvgRank=1.00
+2025-07-04 03:12:26,458 - INFO - efficientnet3d TrainLoss=0.197 | ValLoss=2.004 | MacroF1=0.280 | MacroAP=0.387 | MacroROC=0.607 | AvgRank=1.00
+2025-07-04 03:12:26,464 - INFO - ===== Epoch 127/200 =====
+2025-07-04 03:13:06,033 - INFO - resnet34 TrainLoss=0.219 | ValLoss=2.053 | MacroF1=0.367 | MacroAP=0.577 | MacroROC=0.706 | AvgRank=1.00
+2025-07-04 03:13:28,311 - INFO - densenet121 TrainLoss=0.261 | ValLoss=1.902 | MacroF1=0.453 | MacroAP=0.504 | MacroROC=0.756 | AvgRank=1.00
+2025-07-04 03:13:58,922 - INFO - efficientnet3d TrainLoss=0.276 | ValLoss=1.614 | MacroF1=0.364 | MacroAP=0.571 | MacroROC=0.772 | AvgRank=1.00
+2025-07-04 03:13:58,929 - INFO - ===== Epoch 128/200 =====
+2025-07-04 03:14:39,599 - INFO - resnet34 TrainLoss=0.188 | ValLoss=2.048 | MacroF1=0.500 | MacroAP=0.616 | MacroROC=0.730 | AvgRank=1.00
+2025-07-04 03:15:01,121 - INFO - densenet121 TrainLoss=0.147 | ValLoss=1.846 | MacroF1=0.456 | MacroAP=0.569 | MacroROC=0.779 | AvgRank=1.00
+2025-07-04 03:15:29,863 - INFO - efficientnet3d TrainLoss=0.268 | ValLoss=1.716 | MacroF1=0.347 | MacroAP=0.483 | MacroROC=0.718 | AvgRank=1.00
+2025-07-04 03:15:29,869 - INFO - ===== Epoch 129/200 =====
+2025-07-04 03:16:10,947 - INFO - resnet34 TrainLoss=0.214 | ValLoss=2.088 | MacroF1=0.424 | MacroAP=0.552 | MacroROC=0.718 | AvgRank=1.00
+2025-07-04 03:16:32,378 - INFO - densenet121 TrainLoss=0.193 | ValLoss=1.878 | MacroF1=0.510 | MacroAP=0.606 | MacroROC=0.779 | AvgRank=1.00
+2025-07-04 03:17:02,575 - INFO - efficientnet3d TrainLoss=0.251 | ValLoss=1.675 | MacroF1=0.487 | MacroAP=0.514 | MacroROC=0.785 | AvgRank=1.00
+2025-07-04 03:17:02,581 - INFO - ===== Epoch 130/200 =====
+2025-07-04 03:17:46,302 - INFO - resnet34 TrainLoss=0.229 | ValLoss=2.373 | MacroF1=0.379 | MacroAP=0.566 | MacroROC=0.715 | AvgRank=1.00
+2025-07-04 03:18:08,007 - INFO - densenet121 TrainLoss=0.298 | ValLoss=1.825 | MacroF1=0.482 | MacroAP=0.572 | MacroROC=0.776 | AvgRank=1.00
+2025-07-04 03:18:36,936 - INFO - efficientnet3d TrainLoss=0.249 | ValLoss=1.778 | MacroF1=0.419 | MacroAP=0.569 | MacroROC=0.761 | AvgRank=1.00
+2025-07-04 03:18:36,942 - INFO - ===== Epoch 131/200 =====
+2025-07-04 03:19:18,249 - INFO - resnet34 TrainLoss=0.272 | ValLoss=2.047 | MacroF1=0.458 | MacroAP=0.538 | MacroROC=0.727 | AvgRank=1.00
+2025-07-04 03:19:40,242 - INFO - densenet121 TrainLoss=0.268 | ValLoss=1.714 | MacroF1=0.554 | MacroAP=0.586 | MacroROC=0.787 | AvgRank=1.00
+2025-07-04 03:20:07,020 - INFO - efficientnet3d TrainLoss=0.245 | ValLoss=2.032 | MacroF1=0.394 | MacroAP=0.601 | MacroROC=0.762 | AvgRank=1.00
+2025-07-04 03:20:07,026 - INFO - ===== Epoch 132/200 =====
+2025-07-04 03:20:47,087 - INFO - resnet34 TrainLoss=0.171 | ValLoss=2.281 | MacroF1=0.455 | MacroAP=0.509 | MacroROC=0.699 | AvgRank=1.00
+2025-07-04 03:21:06,518 - INFO - densenet121 TrainLoss=0.179 | ValLoss=1.673 | MacroF1=0.527 | MacroAP=0.546 | MacroROC=0.788 | AvgRank=1.00
+2025-07-04 03:21:36,081 - INFO - efficientnet3d TrainLoss=0.196 | ValLoss=1.836 | MacroF1=0.384 | MacroAP=0.517 | MacroROC=0.760 | AvgRank=1.00
+2025-07-04 03:21:36,087 - INFO - ===== Epoch 133/200 =====
+2025-07-04 03:22:18,776 - INFO - resnet34 TrainLoss=0.221 | ValLoss=2.218 | MacroF1=0.494 | MacroAP=0.557 | MacroROC=0.716 | AvgRank=1.00
+2025-07-04 03:22:40,430 - INFO - densenet121 TrainLoss=0.170 | ValLoss=1.776 | MacroF1=0.505 | MacroAP=0.566 | MacroROC=0.764 | AvgRank=1.00
+2025-07-04 03:23:10,343 - INFO - efficientnet3d TrainLoss=0.239 | ValLoss=1.919 | MacroF1=0.343 | MacroAP=0.521 | MacroROC=0.758 | AvgRank=1.00
+2025-07-04 03:23:10,349 - INFO - ===== Epoch 134/200 =====
+2025-07-04 03:23:50,514 - INFO - resnet34 TrainLoss=0.180 | ValLoss=2.088 | MacroF1=0.448 | MacroAP=0.551 | MacroROC=0.716 | AvgRank=1.00
+2025-07-04 03:24:14,070 - INFO - densenet121 TrainLoss=0.227 | ValLoss=1.826 | MacroF1=0.542 | MacroAP=0.587 | MacroROC=0.755 | AvgRank=1.00
+2025-07-04 03:24:43,178 - INFO - efficientnet3d TrainLoss=0.272 | ValLoss=1.666 | MacroF1=0.380 | MacroAP=0.571 | MacroROC=0.762 | AvgRank=1.00
+2025-07-04 03:24:43,184 - INFO - ===== Epoch 135/200 =====
+2025-07-04 03:25:23,018 - INFO - resnet34 TrainLoss=0.193 | ValLoss=2.215 | MacroF1=0.488 | MacroAP=0.460 | MacroROC=0.708 | AvgRank=1.00
+2025-07-04 03:25:45,047 - INFO - densenet121 TrainLoss=0.183 | ValLoss=1.807 | MacroF1=0.481 | MacroAP=0.522 | MacroROC=0.747 | AvgRank=1.00
+2025-07-04 03:26:14,761 - INFO - efficientnet3d TrainLoss=0.165 | ValLoss=1.932 | MacroF1=0.485 | MacroAP=0.564 | MacroROC=0.769 | AvgRank=1.00
+2025-07-04 03:26:14,767 - INFO - ===== Epoch 136/200 =====
+2025-07-04 03:26:55,707 - INFO - resnet34 TrainLoss=0.203 | ValLoss=2.149 | MacroF1=0.460 | MacroAP=0.516 | MacroROC=0.698 | AvgRank=1.00
+2025-07-04 03:27:16,687 - INFO - densenet121 TrainLoss=0.193 | ValLoss=1.696 | MacroF1=0.517 | MacroAP=0.647 | MacroROC=0.762 | AvgRank=1.00
+2025-07-04 03:27:48,983 - INFO - efficientnet3d TrainLoss=0.208 | ValLoss=1.649 | MacroF1=0.392 | MacroAP=0.543 | MacroROC=0.704 | AvgRank=1.00
+2025-07-04 03:27:48,990 - INFO - ===== Epoch 137/200 =====
+2025-07-04 03:28:31,140 - INFO - resnet34 TrainLoss=0.212 | ValLoss=1.952 | MacroF1=0.441 | MacroAP=0.460 | MacroROC=0.689 | AvgRank=1.00
+2025-07-04 03:28:53,295 - INFO - densenet121 TrainLoss=0.155 | ValLoss=1.780 | MacroF1=0.509 | MacroAP=0.648 | MacroROC=0.780 | AvgRank=1.00
+2025-07-04 03:29:23,868 - INFO - efficientnet3d TrainLoss=0.236 | ValLoss=1.810 | MacroF1=0.372 | MacroAP=0.625 | MacroROC=0.763 | AvgRank=1.00
+2025-07-04 03:29:23,874 - INFO - ===== Epoch 138/200 =====
+2025-07-04 03:30:03,923 - INFO - resnet34 TrainLoss=0.217 | ValLoss=2.066 | MacroF1=0.420 | MacroAP=0.535 | MacroROC=0.723 | AvgRank=1.00
+2025-07-04 03:30:26,023 - INFO - densenet121 TrainLoss=0.177 | ValLoss=1.777 | MacroF1=0.556 | MacroAP=0.561 | MacroROC=0.793 | AvgRank=1.00
+2025-07-04 03:30:55,506 - INFO - efficientnet3d TrainLoss=0.248 | ValLoss=1.675 | MacroF1=0.491 | MacroAP=0.556 | MacroROC=0.756 | AvgRank=1.00
+2025-07-04 03:30:55,511 - INFO - ===== Epoch 139/200 =====
+2025-07-04 03:31:35,475 - INFO - resnet34 TrainLoss=0.205 | ValLoss=1.965 | MacroF1=0.472 | MacroAP=0.568 | MacroROC=0.726 | AvgRank=1.00
+2025-07-04 03:31:55,664 - INFO - densenet121 TrainLoss=0.282 | ValLoss=1.686 | MacroF1=0.603 | MacroAP=0.614 | MacroROC=0.809 | AvgRank=1.00
+2025-07-04 03:32:23,775 - INFO - efficientnet3d TrainLoss=0.262 | ValLoss=1.726 | MacroF1=0.409 | MacroAP=0.600 | MacroROC=0.771 | AvgRank=1.00
+2025-07-04 03:32:23,781 - INFO - ===== Epoch 140/200 =====
+2025-07-04 03:33:05,358 - INFO - resnet34 TrainLoss=0.164 | ValLoss=2.209 | MacroF1=0.398 | MacroAP=0.537 | MacroROC=0.708 | AvgRank=1.00
+2025-07-04 03:33:26,774 - INFO - densenet121 TrainLoss=0.174 | ValLoss=1.825 | MacroF1=0.542 | MacroAP=0.512 | MacroROC=0.735 | AvgRank=1.00
+2025-07-04 03:33:53,218 - INFO - efficientnet3d TrainLoss=0.262 | ValLoss=1.807 | MacroF1=0.408 | MacroAP=0.594 | MacroROC=0.765 | AvgRank=1.00
+2025-07-04 03:33:53,224 - INFO - ===== Epoch 141/200 =====
+2025-07-04 03:34:33,295 - INFO - resnet34 TrainLoss=0.186 | ValLoss=2.007 | MacroF1=0.393 | MacroAP=0.557 | MacroROC=0.724 | AvgRank=1.00
+2025-07-04 03:34:55,367 - INFO - densenet121 TrainLoss=0.252 | ValLoss=1.694 | MacroF1=0.480 | MacroAP=0.544 | MacroROC=0.762 | AvgRank=1.00
+2025-07-04 03:35:25,923 - INFO - efficientnet3d TrainLoss=0.244 | ValLoss=1.685 | MacroF1=0.537 | MacroAP=0.663 | MacroROC=0.778 | AvgRank=1.00
+2025-07-04 03:35:25,927 - INFO - ===== Epoch 142/200 =====
+2025-07-04 03:36:06,123 - INFO - resnet34 TrainLoss=0.212 | ValLoss=1.955 | MacroF1=0.451 | MacroAP=0.523 | MacroROC=0.729 | AvgRank=1.00
+2025-07-04 03:36:27,464 - INFO - densenet121 TrainLoss=0.168 | ValLoss=1.700 | MacroF1=0.615 | MacroAP=0.631 | MacroROC=0.783 | AvgRank=1.00
+2025-07-04 03:36:57,774 - INFO - efficientnet3d TrainLoss=0.258 | ValLoss=1.753 | MacroF1=0.399 | MacroAP=0.570 | MacroROC=0.770 | AvgRank=1.00
+2025-07-04 03:36:57,781 - INFO - ===== Epoch 143/200 =====
+2025-07-04 03:37:36,432 - INFO - resnet34 TrainLoss=0.152 | ValLoss=2.011 | MacroF1=0.486 | MacroAP=0.561 | MacroROC=0.732 | AvgRank=1.00
+2025-07-04 03:37:57,819 - INFO - densenet121 TrainLoss=0.196 | ValLoss=1.921 | MacroF1=0.560 | MacroAP=0.489 | MacroROC=0.770 | AvgRank=1.00
+2025-07-04 03:38:27,188 - INFO - efficientnet3d TrainLoss=0.223 | ValLoss=1.665 | MacroF1=0.418 | MacroAP=0.643 | MacroROC=0.766 | AvgRank=1.00
+2025-07-04 03:38:27,194 - INFO - ===== Epoch 144/200 =====
+2025-07-04 03:39:06,481 - INFO - resnet34 TrainLoss=0.209 | ValLoss=2.121 | MacroF1=0.481 | MacroAP=0.518 | MacroROC=0.697 | AvgRank=1.00
+2025-07-04 03:39:28,099 - INFO - densenet121 TrainLoss=0.175 | ValLoss=1.701 | MacroF1=0.571 | MacroAP=0.639 | MacroROC=0.807 | AvgRank=1.00
+2025-07-04 03:39:55,685 - INFO - efficientnet3d TrainLoss=0.207 | ValLoss=1.779 | MacroF1=0.393 | MacroAP=0.579 | MacroROC=0.778 | AvgRank=1.00
+2025-07-04 03:39:55,691 - INFO - ===== Epoch 145/200 =====
+2025-07-04 03:40:35,910 - INFO - resnet34 TrainLoss=0.153 | ValLoss=2.105 | MacroF1=0.492 | MacroAP=0.583 | MacroROC=0.722 | AvgRank=1.00
+2025-07-04 03:40:57,272 - INFO - densenet121 TrainLoss=0.149 | ValLoss=1.737 | MacroF1=0.558 | MacroAP=0.582 | MacroROC=0.783 | AvgRank=1.00
+2025-07-04 03:41:26,636 - INFO - efficientnet3d TrainLoss=0.218 | ValLoss=1.657 | MacroF1=0.433 | MacroAP=0.658 | MacroROC=0.812 | AvgRank=1.00
+2025-07-04 03:41:26,643 - INFO - ===== Epoch 146/200 =====
+2025-07-04 03:42:09,595 - INFO - resnet34 TrainLoss=0.223 | ValLoss=1.945 | MacroF1=0.419 | MacroAP=0.553 | MacroROC=0.731 | AvgRank=1.00
+2025-07-04 03:42:32,544 - INFO - densenet121 TrainLoss=0.181 | ValLoss=1.694 | MacroF1=0.552 | MacroAP=0.611 | MacroROC=0.817 | AvgRank=1.00
+2025-07-04 03:43:03,548 - INFO - efficientnet3d TrainLoss=0.236 | ValLoss=1.851 | MacroF1=0.406 | MacroAP=0.573 | MacroROC=0.779 | AvgRank=1.00
+2025-07-04 03:43:03,554 - INFO - ===== Epoch 147/200 =====
+2025-07-04 03:43:47,457 - INFO - resnet34 TrainLoss=0.170 | ValLoss=1.971 | MacroF1=0.396 | MacroAP=0.544 | MacroROC=0.734 | AvgRank=1.00
+2025-07-04 03:44:10,016 - INFO - densenet121 TrainLoss=0.175 | ValLoss=1.618 | MacroF1=0.528 | MacroAP=0.667 | MacroROC=0.807 | AvgRank=1.00
+2025-07-04 03:44:39,787 - INFO - efficientnet3d TrainLoss=0.197 | ValLoss=1.676 | MacroF1=0.445 | MacroAP=0.597 | MacroROC=0.777 | AvgRank=1.00
+2025-07-04 03:44:39,795 - INFO - ===== Epoch 148/200 =====
+2025-07-04 03:45:20,065 - INFO - resnet34 TrainLoss=0.175 | ValLoss=1.944 | MacroF1=0.401 | MacroAP=0.597 | MacroROC=0.739 | AvgRank=1.00
+2025-07-04 03:45:40,435 - INFO - densenet121 TrainLoss=0.143 | ValLoss=1.745 | MacroF1=0.539 | MacroAP=0.611 | MacroROC=0.776 | AvgRank=1.00
+2025-07-04 03:46:10,661 - INFO - efficientnet3d TrainLoss=0.225 | ValLoss=1.747 | MacroF1=0.412 | MacroAP=0.606 | MacroROC=0.761 | AvgRank=1.00
+2025-07-04 03:46:10,668 - INFO - ===== Epoch 149/200 =====
+2025-07-04 03:46:52,298 - INFO - resnet34 TrainLoss=0.172 | ValLoss=2.006 | MacroF1=0.511 | MacroAP=0.559 | MacroROC=0.738 | AvgRank=1.00
+2025-07-04 03:47:13,546 - INFO - densenet121 TrainLoss=0.182 | ValLoss=1.700 | MacroF1=0.610 | MacroAP=0.603 | MacroROC=0.803 | AvgRank=1.00
+2025-07-04 03:47:43,675 - INFO - efficientnet3d TrainLoss=0.220 | ValLoss=1.748 | MacroF1=0.444 | MacroAP=0.610 | MacroROC=0.756 | AvgRank=1.00
+2025-07-04 03:47:43,680 - INFO - ===== Epoch 150/200 =====
+2025-07-04 03:48:23,590 - INFO - resnet34 TrainLoss=0.164 | ValLoss=1.987 | MacroF1=0.481 | MacroAP=0.514 | MacroROC=0.709 | AvgRank=1.00
+2025-07-04 03:48:45,621 - INFO - densenet121 TrainLoss=0.171 | ValLoss=1.745 | MacroF1=0.603 | MacroAP=0.541 | MacroROC=0.790 | AvgRank=1.00
+2025-07-04 03:49:14,234 - INFO - efficientnet3d TrainLoss=0.285 | ValLoss=1.682 | MacroF1=0.412 | MacroAP=0.596 | MacroROC=0.769 | AvgRank=1.00
+2025-07-04 03:49:14,240 - INFO - ===== Epoch 151/200 =====
+2025-07-04 03:49:55,089 - INFO - resnet34 TrainLoss=0.173 | ValLoss=2.063 | MacroF1=0.412 | MacroAP=0.506 | MacroROC=0.727 | AvgRank=1.00
+2025-07-04 03:50:17,331 - INFO - densenet121 TrainLoss=0.163 | ValLoss=1.713 | MacroF1=0.586 | MacroAP=0.599 | MacroROC=0.800 | AvgRank=1.00
+2025-07-04 03:50:45,917 - INFO - efficientnet3d TrainLoss=0.197 | ValLoss=1.725 | MacroF1=0.486 | MacroAP=0.586 | MacroROC=0.774 | AvgRank=1.00
+2025-07-04 03:50:45,923 - INFO - ===== Epoch 152/200 =====
+2025-07-04 03:51:24,514 - INFO - resnet34 TrainLoss=0.173 | ValLoss=1.903 | MacroF1=0.431 | MacroAP=0.584 | MacroROC=0.737 | AvgRank=1.00
+2025-07-04 03:51:47,407 - INFO - densenet121 TrainLoss=0.183 | ValLoss=1.656 | MacroF1=0.598 | MacroAP=0.591 | MacroROC=0.800 | AvgRank=1.00
+2025-07-04 03:52:16,915 - INFO - efficientnet3d TrainLoss=0.194 | ValLoss=1.677 | MacroF1=0.399 | MacroAP=0.591 | MacroROC=0.778 | AvgRank=1.00
+2025-07-04 03:52:16,921 - INFO - ===== Epoch 153/200 =====
+2025-07-04 03:52:58,544 - INFO - resnet34 TrainLoss=0.183 | ValLoss=2.010 | MacroF1=0.447 | MacroAP=0.516 | MacroROC=0.744 | AvgRank=1.00
+2025-07-04 03:53:18,780 - INFO - densenet121 TrainLoss=0.164 | ValLoss=1.733 | MacroF1=0.595 | MacroAP=0.549 | MacroROC=0.800 | AvgRank=1.00
+2025-07-04 03:53:47,521 - INFO - efficientnet3d TrainLoss=0.215 | ValLoss=1.739 | MacroF1=0.430 | MacroAP=0.597 | MacroROC=0.780 | AvgRank=1.00
+2025-07-04 03:53:47,530 - INFO - ===== Epoch 154/200 =====
+2025-07-04 03:54:30,070 - INFO - resnet34 TrainLoss=0.162 | ValLoss=1.976 | MacroF1=0.467 | MacroAP=0.531 | MacroROC=0.716 | AvgRank=1.00
+2025-07-04 03:54:52,312 - INFO - densenet121 TrainLoss=0.231 | ValLoss=1.710 | MacroF1=0.547 | MacroAP=0.622 | MacroROC=0.803 | AvgRank=1.00
+2025-07-04 03:55:20,425 - INFO - efficientnet3d TrainLoss=0.252 | ValLoss=1.658 | MacroF1=0.472 | MacroAP=0.621 | MacroROC=0.790 | AvgRank=1.00
+2025-07-04 03:55:20,433 - INFO - ===== Epoch 155/200 =====
+2025-07-04 03:56:01,671 - INFO - resnet34 TrainLoss=0.185 | ValLoss=1.847 | MacroF1=0.469 | MacroAP=0.526 | MacroROC=0.738 | AvgRank=1.00
+2025-07-04 03:56:22,160 - INFO - densenet121 TrainLoss=0.148 | ValLoss=1.852 | MacroF1=0.538 | MacroAP=0.511 | MacroROC=0.777 | AvgRank=1.00
+2025-07-04 03:56:54,291 - INFO - efficientnet3d TrainLoss=0.202 | ValLoss=1.653 | MacroF1=0.581 | MacroAP=0.620 | MacroROC=0.793 | AvgRank=1.00
+2025-07-04 03:56:54,297 - INFO - ===== Epoch 156/200 =====
+2025-07-04 03:57:33,799 - INFO - resnet34 TrainLoss=0.196 | ValLoss=1.902 | MacroF1=0.521 | MacroAP=0.573 | MacroROC=0.761 | AvgRank=1.00
+2025-07-04 03:57:53,705 - INFO - densenet121 TrainLoss=0.165 | ValLoss=1.744 | MacroF1=0.585 | MacroAP=0.600 | MacroROC=0.812 | AvgRank=1.00
+2025-07-04 03:58:25,765 - INFO - efficientnet3d TrainLoss=0.242 | ValLoss=1.596 | MacroF1=0.494 | MacroAP=0.594 | MacroROC=0.772 | AvgRank=1.00
+2025-07-04 03:58:25,772 - INFO - ===== Epoch 157/200 =====
+2025-07-04 03:59:04,733 - INFO - resnet34 TrainLoss=0.200 | ValLoss=1.764 | MacroF1=0.531 | MacroAP=0.596 | MacroROC=0.738 | AvgRank=1.00
+2025-07-04 03:59:27,974 - INFO - densenet121 TrainLoss=0.154 | ValLoss=1.706 | MacroF1=0.572 | MacroAP=0.559 | MacroROC=0.799 | AvgRank=1.00
+2025-07-04 03:59:56,959 - INFO - efficientnet3d TrainLoss=0.223 | ValLoss=1.722 | MacroF1=0.489 | MacroAP=0.600 | MacroROC=0.785 | AvgRank=1.00
+2025-07-04 03:59:56,965 - INFO - ===== Epoch 158/200 =====
+2025-07-04 04:00:36,422 - INFO - resnet34 TrainLoss=0.186 | ValLoss=1.967 | MacroF1=0.518 | MacroAP=0.560 | MacroROC=0.725 | AvgRank=1.00
+2025-07-04 04:00:59,024 - INFO - densenet121 TrainLoss=0.164 | ValLoss=1.750 | MacroF1=0.559 | MacroAP=0.587 | MacroROC=0.773 | AvgRank=1.00
+2025-07-04 04:01:29,806 - INFO - efficientnet3d TrainLoss=0.210 | ValLoss=1.686 | MacroF1=0.534 | MacroAP=0.599 | MacroROC=0.791 | AvgRank=1.00
+2025-07-04 04:01:29,812 - INFO - ===== Epoch 159/200 =====
+2025-07-04 04:02:09,648 - INFO - resnet34 TrainLoss=0.161 | ValLoss=1.857 | MacroF1=0.490 | MacroAP=0.570 | MacroROC=0.751 | AvgRank=1.00
+2025-07-04 04:02:32,686 - INFO - densenet121 TrainLoss=0.162 | ValLoss=1.763 | MacroF1=0.567 | MacroAP=0.589 | MacroROC=0.779 | AvgRank=1.00
+2025-07-04 04:03:03,166 - INFO - efficientnet3d TrainLoss=0.175 | ValLoss=1.700 | MacroF1=0.541 | MacroAP=0.648 | MacroROC=0.803 | AvgRank=1.00
+2025-07-04 04:03:03,173 - INFO - ===== Epoch 160/200 =====
+2025-07-04 04:03:44,042 - INFO - resnet34 TrainLoss=0.155 | ValLoss=1.883 | MacroF1=0.599 | MacroAP=0.655 | MacroROC=0.773 | AvgRank=1.00
+2025-07-04 04:04:05,266 - INFO - densenet121 TrainLoss=0.160 | ValLoss=1.712 | MacroF1=0.548 | MacroAP=0.557 | MacroROC=0.779 | AvgRank=1.00
+2025-07-04 04:04:34,479 - INFO - efficientnet3d TrainLoss=0.265 | ValLoss=1.705 | MacroF1=0.491 | MacroAP=0.675 | MacroROC=0.809 | AvgRank=1.00
+2025-07-04 04:04:34,485 - INFO - ===== Epoch 161/200 =====
+2025-07-04 04:05:14,955 - INFO - resnet34 TrainLoss=0.175 | ValLoss=1.930 | MacroF1=0.410 | MacroAP=0.535 | MacroROC=0.739 | AvgRank=1.00
+2025-07-04 04:05:35,711 - INFO - densenet121 TrainLoss=0.173 | ValLoss=1.732 | MacroF1=0.577 | MacroAP=0.548 | MacroROC=0.788 | AvgRank=1.00
+2025-07-04 04:06:04,388 - INFO - efficientnet3d TrainLoss=0.195 | ValLoss=1.624 | MacroF1=0.509 | MacroAP=0.607 | MacroROC=0.790 | AvgRank=1.00
+2025-07-04 04:06:04,393 - INFO - ===== Epoch 162/200 =====
+2025-07-04 04:06:43,476 - INFO - resnet34 TrainLoss=0.165 | ValLoss=1.790 | MacroF1=0.513 | MacroAP=0.598 | MacroROC=0.740 | AvgRank=1.00
+2025-07-04 04:07:05,781 - INFO - densenet121 TrainLoss=0.158 | ValLoss=1.668 | MacroF1=0.534 | MacroAP=0.606 | MacroROC=0.791 | AvgRank=1.00
+2025-07-04 04:07:35,398 - INFO - efficientnet3d TrainLoss=0.204 | ValLoss=1.625 | MacroF1=0.543 | MacroAP=0.627 | MacroROC=0.804 | AvgRank=1.00
+2025-07-04 04:07:35,404 - INFO - ===== Epoch 163/200 =====
+2025-07-04 04:08:16,450 - INFO - resnet34 TrainLoss=0.180 | ValLoss=1.858 | MacroF1=0.444 | MacroAP=0.577 | MacroROC=0.730 | AvgRank=1.00
+2025-07-04 04:08:38,760 - INFO - densenet121 TrainLoss=0.149 | ValLoss=1.701 | MacroF1=0.516 | MacroAP=0.590 | MacroROC=0.770 | AvgRank=1.00
+2025-07-04 04:09:08,161 - INFO - efficientnet3d TrainLoss=0.178 | ValLoss=1.595 | MacroF1=0.590 | MacroAP=0.654 | MacroROC=0.828 | AvgRank=1.00
+2025-07-04 04:09:08,168 - INFO - ===== Epoch 164/200 =====
+2025-07-04 04:09:47,637 - INFO - resnet34 TrainLoss=0.168 | ValLoss=1.961 | MacroF1=0.453 | MacroAP=0.580 | MacroROC=0.733 | AvgRank=1.00
+2025-07-04 04:10:09,939 - INFO - densenet121 TrainLoss=0.138 | ValLoss=1.749 | MacroF1=0.615 | MacroAP=0.588 | MacroROC=0.791 | AvgRank=1.00
+2025-07-04 04:10:38,654 - INFO - efficientnet3d TrainLoss=0.191 | ValLoss=1.690 | MacroF1=0.530 | MacroAP=0.616 | MacroROC=0.799 | AvgRank=1.00
+2025-07-04 04:10:38,660 - INFO - ===== Epoch 165/200 =====
+2025-07-04 04:11:18,745 - INFO - resnet34 TrainLoss=0.155 | ValLoss=1.934 | MacroF1=0.502 | MacroAP=0.626 | MacroROC=0.758 | AvgRank=1.00
+2025-07-04 04:11:41,303 - INFO - densenet121 TrainLoss=0.138 | ValLoss=1.778 | MacroF1=0.544 | MacroAP=0.604 | MacroROC=0.769 | AvgRank=1.00
+2025-07-04 04:12:09,296 - INFO - efficientnet3d TrainLoss=0.261 | ValLoss=1.731 | MacroF1=0.485 | MacroAP=0.639 | MacroROC=0.797 | AvgRank=1.00
+2025-07-04 04:12:09,303 - INFO - ===== Epoch 166/200 =====
+2025-07-04 04:12:46,943 - INFO - resnet34 TrainLoss=0.174 | ValLoss=1.813 | MacroF1=0.509 | MacroAP=0.567 | MacroROC=0.750 | AvgRank=1.00
+2025-07-04 04:13:08,571 - INFO - densenet121 TrainLoss=0.137 | ValLoss=1.672 | MacroF1=0.555 | MacroAP=0.603 | MacroROC=0.781 | AvgRank=1.00
+2025-07-04 04:13:37,658 - INFO - efficientnet3d TrainLoss=0.174 | ValLoss=1.793 | MacroF1=0.499 | MacroAP=0.583 | MacroROC=0.767 | AvgRank=1.00
+2025-07-04 04:13:37,664 - INFO - ===== Epoch 167/200 =====
+2025-07-04 04:14:16,970 - INFO - resnet34 TrainLoss=0.193 | ValLoss=1.944 | MacroF1=0.453 | MacroAP=0.542 | MacroROC=0.734 | AvgRank=1.00
+2025-07-04 04:14:38,926 - INFO - densenet121 TrainLoss=0.147 | ValLoss=1.761 | MacroF1=0.566 | MacroAP=0.524 | MacroROC=0.775 | AvgRank=1.00
+2025-07-04 04:15:09,733 - INFO - efficientnet3d TrainLoss=0.215 | ValLoss=1.756 | MacroF1=0.424 | MacroAP=0.593 | MacroROC=0.791 | AvgRank=1.00
+2025-07-04 04:15:09,739 - INFO - ===== Epoch 168/200 =====
+2025-07-04 04:15:49,941 - INFO - resnet34 TrainLoss=0.146 | ValLoss=1.810 | MacroF1=0.506 | MacroAP=0.557 | MacroROC=0.740 | AvgRank=1.00
+2025-07-04 04:16:11,874 - INFO - densenet121 TrainLoss=0.152 | ValLoss=1.706 | MacroF1=0.612 | MacroAP=0.581 | MacroROC=0.779 | AvgRank=1.00
+2025-07-04 04:16:44,166 - INFO - efficientnet3d TrainLoss=0.192 | ValLoss=1.825 | MacroF1=0.495 | MacroAP=0.668 | MacroROC=0.796 | AvgRank=1.00
+2025-07-04 04:16:44,172 - INFO - ===== Epoch 169/200 =====
+2025-07-04 04:17:25,939 - INFO - resnet34 TrainLoss=0.181 | ValLoss=1.859 | MacroF1=0.521 | MacroAP=0.597 | MacroROC=0.748 | AvgRank=1.00
+2025-07-04 04:17:49,413 - INFO - densenet121 TrainLoss=0.150 | ValLoss=1.627 | MacroF1=0.589 | MacroAP=0.607 | MacroROC=0.775 | AvgRank=1.00
+2025-07-04 04:18:18,438 - INFO - efficientnet3d TrainLoss=0.179 | ValLoss=1.724 | MacroF1=0.565 | MacroAP=0.667 | MacroROC=0.795 | AvgRank=1.00
+2025-07-04 04:18:18,443 - INFO - ===== Epoch 170/200 =====
+2025-07-04 04:18:58,332 - INFO - resnet34 TrainLoss=0.156 | ValLoss=1.796 | MacroF1=0.547 | MacroAP=0.607 | MacroROC=0.757 | AvgRank=1.00
+2025-07-04 04:19:18,863 - INFO - densenet121 TrainLoss=0.160 | ValLoss=1.613 | MacroF1=0.598 | MacroAP=0.671 | MacroROC=0.789 | AvgRank=1.00
+2025-07-04 04:19:48,428 - INFO - efficientnet3d TrainLoss=0.156 | ValLoss=1.732 | MacroF1=0.567 | MacroAP=0.657 | MacroROC=0.816 | AvgRank=1.00
+2025-07-04 04:19:48,433 - INFO - ===== Epoch 171/200 =====
+2025-07-04 04:20:26,682 - INFO - resnet34 TrainLoss=0.158 | ValLoss=1.764 | MacroF1=0.577 | MacroAP=0.614 | MacroROC=0.752 | AvgRank=1.00
+2025-07-04 04:20:49,163 - INFO - densenet121 TrainLoss=0.176 | ValLoss=1.718 | MacroF1=0.622 | MacroAP=0.588 | MacroROC=0.778 | AvgRank=1.00
+2025-07-04 04:21:19,399 - INFO - efficientnet3d TrainLoss=0.228 | ValLoss=1.820 | MacroF1=0.519 | MacroAP=0.591 | MacroROC=0.765 | AvgRank=1.00
+2025-07-04 04:21:19,406 - INFO - ===== Epoch 172/200 =====
+2025-07-04 04:21:58,496 - INFO - resnet34 TrainLoss=0.147 | ValLoss=1.859 | MacroF1=0.510 | MacroAP=0.567 | MacroROC=0.752 | AvgRank=1.00
+2025-07-04 04:22:21,520 - INFO - densenet121 TrainLoss=0.152 | ValLoss=1.734 | MacroF1=0.558 | MacroAP=0.587 | MacroROC=0.764 | AvgRank=1.00
+2025-07-04 04:22:50,832 - INFO - efficientnet3d TrainLoss=0.175 | ValLoss=1.797 | MacroF1=0.545 | MacroAP=0.592 | MacroROC=0.751 | AvgRank=1.00
+2025-07-04 04:22:50,838 - INFO - ===== Epoch 173/200 =====
+2025-07-04 04:23:30,094 - INFO - resnet34 TrainLoss=0.157 | ValLoss=1.879 | MacroF1=0.506 | MacroAP=0.562 | MacroROC=0.751 | AvgRank=1.00
+2025-07-04 04:23:53,217 - INFO - densenet121 TrainLoss=0.185 | ValLoss=1.640 | MacroF1=0.572 | MacroAP=0.654 | MacroROC=0.772 | AvgRank=1.00
+2025-07-04 04:24:24,189 - INFO - efficientnet3d TrainLoss=0.174 | ValLoss=1.721 | MacroF1=0.488 | MacroAP=0.561 | MacroROC=0.736 | AvgRank=1.00
+2025-07-04 04:24:24,195 - INFO - ===== Epoch 174/200 =====
+2025-07-04 04:25:05,975 - INFO - resnet34 TrainLoss=0.151 | ValLoss=1.784 | MacroF1=0.517 | MacroAP=0.614 | MacroROC=0.743 | AvgRank=1.00
+2025-07-04 04:25:27,529 - INFO - densenet121 TrainLoss=0.182 | ValLoss=1.582 | MacroF1=0.615 | MacroAP=0.646 | MacroROC=0.801 | AvgRank=1.00
+2025-07-04 04:25:55,785 - INFO - efficientnet3d TrainLoss=0.172 | ValLoss=1.792 | MacroF1=0.493 | MacroAP=0.573 | MacroROC=0.770 | AvgRank=1.00
+2025-07-04 04:25:55,791 - INFO - ===== Epoch 175/200 =====
+2025-07-04 04:26:37,222 - INFO - resnet34 TrainLoss=0.179 | ValLoss=1.854 | MacroF1=0.487 | MacroAP=0.580 | MacroROC=0.734 | AvgRank=1.00
+2025-07-04 04:26:59,887 - INFO - densenet121 TrainLoss=0.179 | ValLoss=1.558 | MacroF1=0.607 | MacroAP=0.677 | MacroROC=0.789 | AvgRank=1.00
+2025-07-04 04:27:28,569 - INFO - efficientnet3d TrainLoss=0.173 | ValLoss=1.828 | MacroF1=0.488 | MacroAP=0.565 | MacroROC=0.769 | AvgRank=1.00
+2025-07-04 04:27:28,575 - INFO - ===== Epoch 176/200 =====
+2025-07-04 04:28:10,579 - INFO - resnet34 TrainLoss=0.158 | ValLoss=1.827 | MacroF1=0.488 | MacroAP=0.582 | MacroROC=0.752 | AvgRank=1.00
+2025-07-04 04:28:31,259 - INFO - densenet121 TrainLoss=0.134 | ValLoss=1.595 | MacroF1=0.630 | MacroAP=0.645 | MacroROC=0.784 | AvgRank=1.00
+2025-07-04 04:28:59,096 - INFO - efficientnet3d TrainLoss=0.178 | ValLoss=1.809 | MacroF1=0.490 | MacroAP=0.559 | MacroROC=0.765 | AvgRank=1.00
+2025-07-04 04:28:59,102 - INFO - ===== Epoch 177/200 =====
+2025-07-04 04:29:37,120 - INFO - resnet34 TrainLoss=0.169 | ValLoss=1.824 | MacroF1=0.477 | MacroAP=0.590 | MacroROC=0.751 | AvgRank=1.00
+2025-07-04 04:29:59,175 - INFO - densenet121 TrainLoss=0.157 | ValLoss=1.598 | MacroF1=0.612 | MacroAP=0.627 | MacroROC=0.792 | AvgRank=1.00
+2025-07-04 04:30:29,499 - INFO - efficientnet3d TrainLoss=0.211 | ValLoss=1.736 | MacroF1=0.496 | MacroAP=0.567 | MacroROC=0.774 | AvgRank=1.00
+2025-07-04 04:30:29,503 - INFO - ===== Epoch 178/200 =====
+2025-07-04 04:31:11,277 - INFO - resnet34 TrainLoss=0.151 | ValLoss=1.919 | MacroF1=0.508 | MacroAP=0.600 | MacroROC=0.772 | AvgRank=1.00
+2025-07-04 04:31:33,904 - INFO - densenet121 TrainLoss=0.136 | ValLoss=1.649 | MacroF1=0.610 | MacroAP=0.644 | MacroROC=0.786 | AvgRank=1.00
+2025-07-04 04:32:03,634 - INFO - efficientnet3d TrainLoss=0.144 | ValLoss=1.829 | MacroF1=0.477 | MacroAP=0.576 | MacroROC=0.760 | AvgRank=1.00
+2025-07-04 04:32:03,641 - INFO - ===== Epoch 179/200 =====
+2025-07-04 04:32:48,746 - INFO - resnet34 TrainLoss=0.140 | ValLoss=1.801 | MacroF1=0.536 | MacroAP=0.584 | MacroROC=0.766 | AvgRank=1.00
+2025-07-04 04:33:10,777 - INFO - densenet121 TrainLoss=0.178 | ValLoss=1.650 | MacroF1=0.594 | MacroAP=0.646 | MacroROC=0.785 | AvgRank=1.00
+2025-07-04 04:33:39,649 - INFO - efficientnet3d TrainLoss=0.181 | ValLoss=1.793 | MacroF1=0.555 | MacroAP=0.602 | MacroROC=0.794 | AvgRank=1.00
+2025-07-04 04:33:39,678 - INFO - ===== Epoch 180/200 =====
+2025-07-04 04:34:20,092 - INFO - resnet34 TrainLoss=0.154 | ValLoss=1.757 | MacroF1=0.496 | MacroAP=0.568 | MacroROC=0.756 | AvgRank=1.00
+2025-07-04 04:34:44,509 - INFO - densenet121 TrainLoss=0.150 | ValLoss=1.621 | MacroF1=0.613 | MacroAP=0.596 | MacroROC=0.790 | AvgRank=1.00
+2025-07-04 04:35:12,928 - INFO - efficientnet3d TrainLoss=0.181 | ValLoss=1.744 | MacroF1=0.510 | MacroAP=0.575 | MacroROC=0.776 | AvgRank=1.00
+2025-07-04 04:35:12,932 - INFO - ===== Epoch 181/200 =====
+2025-07-04 04:35:53,046 - INFO - resnet34 TrainLoss=0.150 | ValLoss=1.830 | MacroF1=0.461 | MacroAP=0.541 | MacroROC=0.744 | AvgRank=1.00
+2025-07-04 04:36:14,830 - INFO - densenet121 TrainLoss=0.148 | ValLoss=1.612 | MacroF1=0.599 | MacroAP=0.583 | MacroROC=0.776 | AvgRank=1.00
+2025-07-04 04:36:43,708 - INFO - efficientnet3d TrainLoss=0.179 | ValLoss=1.715 | MacroF1=0.577 | MacroAP=0.602 | MacroROC=0.782 | AvgRank=1.00
+2025-07-04 04:36:43,715 - INFO - ===== Epoch 182/200 =====
+2025-07-04 04:37:26,796 - INFO - resnet34 TrainLoss=0.136 | ValLoss=1.863 | MacroF1=0.476 | MacroAP=0.559 | MacroROC=0.741 | AvgRank=1.00
+2025-07-04 04:37:50,166 - INFO - densenet121 TrainLoss=0.141 | ValLoss=1.686 | MacroF1=0.607 | MacroAP=0.575 | MacroROC=0.773 | AvgRank=1.00
+2025-07-04 04:38:20,093 - INFO - efficientnet3d TrainLoss=0.167 | ValLoss=1.696 | MacroF1=0.557 | MacroAP=0.616 | MacroROC=0.791 | AvgRank=1.00
+2025-07-04 04:38:20,099 - INFO - ===== Epoch 183/200 =====
+2025-07-04 04:39:03,505 - INFO - resnet34 TrainLoss=0.206 | ValLoss=1.780 | MacroF1=0.486 | MacroAP=0.570 | MacroROC=0.762 | AvgRank=1.00
+2025-07-04 04:39:26,516 - INFO - densenet121 TrainLoss=0.132 | ValLoss=1.644 | MacroF1=0.611 | MacroAP=0.558 | MacroROC=0.777 | AvgRank=1.00
+2025-07-04 04:39:53,529 - INFO - efficientnet3d TrainLoss=0.145 | ValLoss=1.845 | MacroF1=0.530 | MacroAP=0.607 | MacroROC=0.787 | AvgRank=1.00
+2025-07-04 04:39:53,535 - INFO - ===== Epoch 184/200 =====
+2025-07-04 04:40:34,556 - INFO - resnet34 TrainLoss=0.144 | ValLoss=1.839 | MacroF1=0.477 | MacroAP=0.562 | MacroROC=0.753 | AvgRank=1.00
+2025-07-04 04:40:59,338 - INFO - densenet121 TrainLoss=0.148 | ValLoss=1.603 | MacroF1=0.606 | MacroAP=0.609 | MacroROC=0.793 | AvgRank=1.00
+2025-07-04 04:41:30,920 - INFO - efficientnet3d TrainLoss=0.150 | ValLoss=1.786 | MacroF1=0.524 | MacroAP=0.569 | MacroROC=0.764 | AvgRank=1.00
+2025-07-04 04:41:30,927 - INFO - ===== Epoch 185/200 =====
+2025-07-04 04:42:14,561 - INFO - resnet34 TrainLoss=0.153 | ValLoss=1.813 | MacroF1=0.495 | MacroAP=0.559 | MacroROC=0.753 | AvgRank=1.00
+2025-07-04 04:42:38,774 - INFO - densenet121 TrainLoss=0.146 | ValLoss=1.614 | MacroF1=0.625 | MacroAP=0.599 | MacroROC=0.783 | AvgRank=1.00
+2025-07-04 04:43:08,281 - INFO - efficientnet3d TrainLoss=0.149 | ValLoss=1.819 | MacroF1=0.526 | MacroAP=0.581 | MacroROC=0.768 | AvgRank=1.00
+2025-07-04 04:43:08,288 - INFO - ===== Epoch 186/200 =====
+2025-07-04 04:43:50,283 - INFO - resnet34 TrainLoss=0.143 | ValLoss=1.790 | MacroF1=0.465 | MacroAP=0.562 | MacroROC=0.749 | AvgRank=1.00
+2025-07-04 04:44:13,609 - INFO - densenet121 TrainLoss=0.137 | ValLoss=1.634 | MacroF1=0.609 | MacroAP=0.585 | MacroROC=0.788 | AvgRank=1.00
+2025-07-04 04:44:41,917 - INFO - efficientnet3d TrainLoss=0.217 | ValLoss=1.786 | MacroF1=0.522 | MacroAP=0.629 | MacroROC=0.803 | AvgRank=1.00
+2025-07-04 04:44:41,923 - INFO - ===== Epoch 187/200 =====
+2025-07-04 04:45:23,210 - INFO - resnet34 TrainLoss=0.173 | ValLoss=1.775 | MacroF1=0.511 | MacroAP=0.563 | MacroROC=0.748 | AvgRank=1.00
+2025-07-04 04:45:45,299 - INFO - densenet121 TrainLoss=0.183 | ValLoss=1.620 | MacroF1=0.598 | MacroAP=0.594 | MacroROC=0.780 | AvgRank=1.00
+2025-07-04 04:46:16,254 - INFO - efficientnet3d TrainLoss=0.161 | ValLoss=1.688 | MacroF1=0.608 | MacroAP=0.634 | MacroROC=0.799 | AvgRank=1.00
+2025-07-04 04:46:16,259 - INFO - ===== Epoch 188/200 =====
+2025-07-04 04:46:56,093 - INFO - resnet34 TrainLoss=0.154 | ValLoss=1.778 | MacroF1=0.499 | MacroAP=0.566 | MacroROC=0.758 | AvgRank=1.00
+2025-07-04 04:47:18,446 - INFO - densenet121 TrainLoss=0.139 | ValLoss=1.620 | MacroF1=0.601 | MacroAP=0.598 | MacroROC=0.803 | AvgRank=1.00
+2025-07-04 04:47:47,673 - INFO - efficientnet3d TrainLoss=0.184 | ValLoss=1.725 | MacroF1=0.536 | MacroAP=0.605 | MacroROC=0.779 | AvgRank=1.00
+2025-07-04 04:47:47,679 - INFO - ===== Epoch 189/200 =====
+2025-07-04 04:48:31,031 - INFO - resnet34 TrainLoss=0.172 | ValLoss=1.890 | MacroF1=0.491 | MacroAP=0.562 | MacroROC=0.754 | AvgRank=1.00
+2025-07-04 04:48:53,825 - INFO - densenet121 TrainLoss=0.237 | ValLoss=1.588 | MacroF1=0.609 | MacroAP=0.607 | MacroROC=0.802 | AvgRank=1.00
+2025-07-04 04:49:26,632 - INFO - efficientnet3d TrainLoss=0.221 | ValLoss=1.694 | MacroF1=0.594 | MacroAP=0.629 | MacroROC=0.784 | AvgRank=1.00
+2025-07-04 04:49:26,639 - INFO - ===== Epoch 190/200 =====
+2025-07-04 04:50:08,319 - INFO - resnet34 TrainLoss=0.149 | ValLoss=1.817 | MacroF1=0.514 | MacroAP=0.592 | MacroROC=0.758 | AvgRank=1.00
+2025-07-04 04:50:30,730 - INFO - densenet121 TrainLoss=0.198 | ValLoss=1.597 | MacroF1=0.613 | MacroAP=0.612 | MacroROC=0.798 | AvgRank=1.00
+2025-07-04 04:51:02,776 - INFO - efficientnet3d TrainLoss=0.149 | ValLoss=1.720 | MacroF1=0.575 | MacroAP=0.617 | MacroROC=0.784 | AvgRank=1.00
+2025-07-04 04:51:02,782 - INFO - ===== Epoch 191/200 =====
+2025-07-04 04:51:45,340 - INFO - resnet34 TrainLoss=0.156 | ValLoss=1.738 | MacroF1=0.519 | MacroAP=0.613 | MacroROC=0.765 | AvgRank=1.00
+2025-07-04 04:52:09,798 - INFO - densenet121 TrainLoss=0.145 | ValLoss=1.535 | MacroF1=0.615 | MacroAP=0.644 | MacroROC=0.817 | AvgRank=1.00
+2025-07-04 04:52:37,941 - INFO - efficientnet3d TrainLoss=0.189 | ValLoss=1.762 | MacroF1=0.499 | MacroAP=0.571 | MacroROC=0.763 | AvgRank=1.00
+2025-07-04 04:52:37,948 - INFO - ===== Epoch 192/200 =====
+2025-07-04 04:53:17,195 - INFO - resnet34 TrainLoss=0.143 | ValLoss=1.768 | MacroF1=0.497 | MacroAP=0.598 | MacroROC=0.769 | AvgRank=1.00
+2025-07-04 04:53:39,616 - INFO - densenet121 TrainLoss=0.245 | ValLoss=1.604 | MacroF1=0.601 | MacroAP=0.600 | MacroROC=0.805 | AvgRank=1.00
+2025-07-04 04:54:07,039 - INFO - efficientnet3d TrainLoss=0.177 | ValLoss=1.718 | MacroF1=0.589 | MacroAP=0.622 | MacroROC=0.785 | AvgRank=1.00
+2025-07-04 04:54:07,044 - INFO - ===== Epoch 193/200 =====
+2025-07-04 04:54:48,234 - INFO - resnet34 TrainLoss=0.154 | ValLoss=1.709 | MacroF1=0.514 | MacroAP=0.606 | MacroROC=0.765 | AvgRank=1.00
+2025-07-04 04:55:09,924 - INFO - densenet121 TrainLoss=0.145 | ValLoss=1.573 | MacroF1=0.586 | MacroAP=0.648 | MacroROC=0.808 | AvgRank=1.00
+2025-07-04 04:55:37,987 - INFO - efficientnet3d TrainLoss=0.158 | ValLoss=1.660 | MacroF1=0.601 | MacroAP=0.633 | MacroROC=0.793 | AvgRank=1.00
+2025-07-04 04:55:37,994 - INFO - ===== Epoch 194/200 =====
+2025-07-04 04:56:19,083 - INFO - resnet34 TrainLoss=0.153 | ValLoss=1.787 | MacroF1=0.514 | MacroAP=0.577 | MacroROC=0.773 | AvgRank=1.00
+2025-07-04 04:56:38,828 - INFO - densenet121 TrainLoss=0.128 | ValLoss=1.599 | MacroF1=0.589 | MacroAP=0.623 | MacroROC=0.806 | AvgRank=1.00
+2025-07-04 04:57:07,009 - INFO - efficientnet3d TrainLoss=0.197 | ValLoss=1.691 | MacroF1=0.594 | MacroAP=0.625 | MacroROC=0.782 | AvgRank=1.00
+2025-07-04 04:57:07,013 - INFO - ===== Epoch 195/200 =====
+2025-07-04 04:57:48,799 - INFO - resnet34 TrainLoss=0.137 | ValLoss=1.782 | MacroF1=0.505 | MacroAP=0.569 | MacroROC=0.768 | AvgRank=1.00
+2025-07-04 04:58:10,107 - INFO - densenet121 TrainLoss=0.170 | ValLoss=1.596 | MacroF1=0.594 | MacroAP=0.616 | MacroROC=0.810 | AvgRank=1.00
+2025-07-04 04:58:38,208 - INFO - efficientnet3d TrainLoss=0.147 | ValLoss=1.721 | MacroF1=0.606 | MacroAP=0.603 | MacroROC=0.773 | AvgRank=1.00
+2025-07-04 04:58:38,213 - INFO - ===== Epoch 196/200 =====
+2025-07-04 04:59:19,815 - INFO - resnet34 TrainLoss=0.173 | ValLoss=1.758 | MacroF1=0.510 | MacroAP=0.570 | MacroROC=0.766 | AvgRank=1.00
+2025-07-04 04:59:41,325 - INFO - densenet121 TrainLoss=0.150 | ValLoss=1.601 | MacroF1=0.605 | MacroAP=0.627 | MacroROC=0.812 | AvgRank=1.00
+2025-07-04 05:00:12,884 - INFO - efficientnet3d TrainLoss=0.139 | ValLoss=1.713 | MacroF1=0.601 | MacroAP=0.628 | MacroROC=0.791 | AvgRank=1.00
+2025-07-04 05:00:12,889 - INFO - ===== Epoch 197/200 =====
+2025-07-04 05:00:52,387 - INFO - resnet34 TrainLoss=0.139 | ValLoss=1.782 | MacroF1=0.479 | MacroAP=0.578 | MacroROC=0.767 | AvgRank=1.00
+2025-07-04 05:01:14,807 - INFO - densenet121 TrainLoss=0.167 | ValLoss=1.604 | MacroF1=0.601 | MacroAP=0.614 | MacroROC=0.805 | AvgRank=1.00
+2025-07-04 05:01:43,338 - INFO - efficientnet3d TrainLoss=0.177 | ValLoss=1.710 | MacroF1=0.608 | MacroAP=0.628 | MacroROC=0.793 | AvgRank=1.00
+2025-07-04 05:01:43,344 - INFO - ===== Epoch 198/200 =====
+2025-07-04 05:02:24,014 - INFO - resnet34 TrainLoss=0.159 | ValLoss=1.774 | MacroF1=0.482 | MacroAP=0.568 | MacroROC=0.768 | AvgRank=1.00
+2025-07-04 05:02:47,551 - INFO - densenet121 TrainLoss=0.137 | ValLoss=1.593 | MacroF1=0.612 | MacroAP=0.645 | MacroROC=0.806 | AvgRank=1.00
+2025-07-04 05:03:15,534 - INFO - efficientnet3d TrainLoss=0.159 | ValLoss=1.694 | MacroF1=0.589 | MacroAP=0.629 | MacroROC=0.790 | AvgRank=1.00
+2025-07-04 05:03:15,539 - INFO - ===== Epoch 199/200 =====
+2025-07-04 05:03:55,865 - INFO - resnet34 TrainLoss=0.138 | ValLoss=1.738 | MacroF1=0.497 | MacroAP=0.567 | MacroROC=0.768 | AvgRank=1.00
+2025-07-04 05:04:17,248 - INFO - densenet121 TrainLoss=0.127 | ValLoss=1.603 | MacroF1=0.601 | MacroAP=0.640 | MacroROC=0.805 | AvgRank=1.00
+2025-07-04 05:04:46,958 - INFO - efficientnet3d TrainLoss=0.138 | ValLoss=1.721 | MacroF1=0.602 | MacroAP=0.627 | MacroROC=0.800 | AvgRank=1.00
+2025-07-04 05:04:46,964 - INFO - ===== Epoch 200/200 =====
+2025-07-04 05:05:28,857 - INFO - resnet34 TrainLoss=0.145 | ValLoss=1.774 | MacroF1=0.506 | MacroAP=0.565 | MacroROC=0.769 | AvgRank=1.00
+2025-07-04 05:05:49,835 - INFO - densenet121 TrainLoss=0.153 | ValLoss=1.599 | MacroF1=0.601 | MacroAP=0.636 | MacroROC=0.800 | AvgRank=1.00
+2025-07-04 05:06:20,754 - INFO - efficientnet3d TrainLoss=0.151 | ValLoss=1.718 | MacroF1=0.587 | MacroAP=0.617 | MacroROC=0.786 | AvgRank=1.00
+2025-07-04 05:06:20,760 - INFO - 🎉 Training complete
